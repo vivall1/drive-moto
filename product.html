@@ -8,9 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=13">
+  <link rel="stylesheet" href="css/style.css?v=21">
 </head>
-<body>
+<body class="page-product">
   <header class="header">
     <div class="container">
       <div class="header__top">
@@ -226,36 +226,37 @@
               </thead>
               <tbody>
                 <tr data-in-stock="true" data-today="true">
-                  <td>Москва, ул. Науки 25</td>
-                  <td>пн-сб: &nbsp; 08:00-19:00<br>вс: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 09:00-17:00</td>
-                  <td>В наличии</td>
-                  <td>1</td>
+                  <td data-label="Адрес">Москва, ул. Науки 25</td>
+                  <td data-label="Режим работы">пн-сб: &nbsp; 08:00-19:00<br>вс: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 09:00-17:00</td>
+                  <td data-label="Доступно">В наличии</td>
+                  <td data-label="Количество">1</td>
                   <td><button class="btn btn--primary pickup-table__btn" type="button" data-add-to-cart data-id="js-2" data-title="Гидроцикл BRP SeaDoo GTI 155hp SE Long Blue Metallic" data-price="1100475" data-img="images/product/hidro-large.png">КУПИТЬ</button></td>
                 </tr>
                 <tr data-in-stock="true" data-today="true">
-                  <td>Москва, ул. Южная 134</td>
-                  <td>пн-сб: &nbsp; 08:00-19:00<br>вс: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 09:00-17:00</td>
-                  <td>В наличии</td>
-                  <td>2</td>
+                  <td data-label="Адрес">Москва, ул. Южная 134</td>
+                  <td data-label="Режим работы">пн-сб: &nbsp; 08:00-19:00<br>вс: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 09:00-17:00</td>
+                  <td data-label="Доступно">В наличии</td>
+                  <td data-label="Количество">2</td>
                   <td><button class="btn btn--primary pickup-table__btn" type="button" data-add-to-cart data-id="js-2" data-title="Гидроцикл BRP SeaDoo GTI 155hp SE Long Blue Metallic" data-price="1100475" data-img="images/product/hidro-large.png">КУПИТЬ</button></td>
                 </tr>
                 <tr data-in-stock="false" data-today="false">
-                  <td>Санкт-Петербург,<br>ул. Красная 19</td>
-                  <td>пн-сб: &nbsp; 08:00-19:00<br>вс: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 09:00-17:00</td>
-                  <td>Нет в наличии</td>
-                  <td>0</td>
+                  <td data-label="Адрес">Санкт-Петербург,<br>ул. Красная 19</td>
+                  <td data-label="Режим работы">пн-сб: &nbsp; 08:00-19:00<br>вс: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 09:00-17:00</td>
+                  <td data-label="Доступно">Нет в наличии</td>
+                  <td data-label="Количество">0</td>
                   <td><button class="btn btn--secondary pickup-table__btn" type="button" data-notify-product="Гидроцикл BRP SeaDoo GTI 155hp SE Long Blue Metallic">ПОД ЗАКАЗ</button></td>
                 </tr>
                 <tr data-in-stock="false" data-today="false">
-                  <td>Киев, ул Шевченко 167</td>
-                  <td>пн-сб: &nbsp; 08:00-19:00<br>вс: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 09:00-17:00</td>
-                  <td>Нет в наличии</td>
-                  <td>0</td>
+                  <td data-label="Адрес">Киев, ул Шевченко 167</td>
+                  <td data-label="Режим работы">пн-сб: &nbsp; 08:00-19:00<br>вс: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 09:00-17:00</td>
+                  <td data-label="Доступно">Нет в наличии</td>
+                  <td data-label="Количество">0</td>
                   <td><button class="btn btn--secondary pickup-table__btn" type="button" data-notify-product="Гидроцикл BRP SeaDoo GTI 155hp SE Long Blue Metallic">ПОД ЗАКАЗ</button></td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <button class="pickup-table-more" type="button">Показать все магазины</button>
         </div>
 
         <div class="product-tabs__panel" data-panel="delivery">
@@ -356,6 +357,14 @@
             </article>
           </div>
         </div>
+
+        <div class="mobile-carousel-dots" aria-label="Слайды товаров">
+          <button class="mobile-carousel-dot mobile-carousel-dot--active" type="button" data-slide="0" aria-label="Слайд 1"></button>
+          <button class="mobile-carousel-dot" type="button" data-slide="1" aria-label="Слайд 2"></button>
+          <button class="mobile-carousel-dot" type="button" data-slide="2" aria-label="Слайд 3"></button>
+        </div>
+
+        <button class="btn btn--more popular-products__more-mobile" type="button">ПОКАЗАТЬ ЕЩЕ</button>
       </section>
     </div>
   </main>
@@ -402,8 +411,8 @@
         <div class="footer__socials">
           <a href="404.html" class="footer__social-link" aria-label="Instagram"><img src="images/icons/instagram.svg" alt="Instagram"></a>
           <a href="404.html" class="footer__social-link" aria-label="ВКонтакте"><img src="images/icons/vk.svg" alt="VK"></a>
-          <a href="404.html" class="footer__social-link" aria-label="Facebook"><img src="images/icons/facebook.svg" alt="Facebook"></a>
-          <a href="404.html" class="footer__social-link" aria-label="YouTube"><img src="images/icons/youtube.svg" alt="YouTube"></a>
+          <a href="404.html" class="footer__social-link" aria-label="Facebook"><img src="images/icons/facebook.svg?v=2" alt="Facebook"></a>
+          <a href="404.html" class="footer__social-link" aria-label="YouTube"><img src="images/icons/youtube.svg?v=2" alt="YouTube"></a>
         </div>
       </div>
 
@@ -415,6 +424,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=2"></script>
+  <script src="js/main.js?v=3"></script>
 </body>
 </html>

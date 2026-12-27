@@ -1,0 +1,72 @@
+{
+  "home/desktop": {
+    "size": "1920x3064",
+    "scrollHeight": 3064,
+    "overflowX": 0,
+    "brokenImgs": 0,
+    "consoleErrors": 0,
+    "mismatchedPixels": 213879,
+    "totalPixels": 5882880,
+    "pixelmatchPct": 96.36
+  },
+  "catalog/desktop": {
+    "size": "1920x2554",
+    "scrollHeight": 2558,
+    "overflowX": 0,
+    "brokenImgs": 0,
+    "consoleErrors": 0,
+    "mismatchedPixels": 257161,
+    "totalPixels": 4903680,
+    "pixelmatchPct": 94.76
+  },
+  "product/desktop": {
+    "size": "1920x2494",
+    "scrollHeight": 2494,
+    "overflowX": 0,
+    "brokenImgs": 0,
+    "consoleErrors": 0,
+    "mismatchedPixels": 251162,
+    "totalPixels": 4788480,
+    "pixelmatchPct": 94.75
+  },
+  "home/mobile": {
+    "size": "320x4100",
+    "scrollHeight": 4100,
+    "overflowX": 0,
+    "brokenImgs": 0,
+    "consoleErrors": 0,
+    "mismatchedPixels": 238460,
+    "totalPixels": 1312000,
+    "pixelmatchPct": 81.82
+  },
+  "catalog/mobile": {
+    "size": "320x3024",
+    "scrollHeight": 3024,
+    "overflowX": 0,
+    "brokenImgs": 0,
+    "consoleErrors": 0,
+    "mismatchedPixels": 156276,
+    "totalPixels": 967680,
+    "pixelmatchPct": 83.85
+  },
+  "product/mobile": {
+    "size": "320x3816",
+    "scrollHeight": 3816,
+    "overflowX": 0,
+    "brokenImgs": 0,
+    "consoleErrors": 0,
+    "mismatchedPixels": 159323,
+    "totalPixels": 1221120,
+    "pixelmatchPct": 86.95
+  },
+  "menu/mobile": {
+    "size": "320x1170",
+    "scrollHeight": 3747,
+    "overflowX": 0,
+    "brokenImgs": 0,
+    "consoleErrors": 0,
+    "mismatchedPixels": 95206,
+    "totalPixels": 374400,
+    "pixelmatchPct": 74.57
+  }
+}

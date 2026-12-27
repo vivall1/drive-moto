@@ -1,0 +1,274 @@
+{
+  "responsive": {
+    "/index.html": {
+      "320": {
+        "overflowX": 0,
+        "minPriceCartGap": 24.3,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "375": {
+        "overflowX": 0,
+        "minPriceCartGap": 24.3,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "390": {
+        "overflowX": 0,
+        "minPriceCartGap": 24.3,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "414": {
+        "overflowX": 0,
+        "minPriceCartGap": 24.3,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "640": {
+        "overflowX": 0,
+        "minPriceCartGap": 24.3,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "768": {
+        "overflowX": 0,
+        "minPriceCartGap": 92,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "1024": {
+        "overflowX": 0,
+        "minPriceCartGap": 80.1,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "1280": {
+        "overflowX": 0,
+        "minPriceCartGap": 15.1,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "1440": {
+        "overflowX": 0,
+        "minPriceCartGap": 15.1,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "1920": {
+        "overflowX": 0,
+        "minPriceCartGap": 15.1,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      }
+    },
+    "/catalog.html": {
+      "320": {
+        "overflowX": 0,
+        "minPriceCartGap": 16.4,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "375": {
+        "overflowX": 0,
+        "minPriceCartGap": 16.4,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "390": {
+        "overflowX": 0,
+        "minPriceCartGap": 16.4,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "414": {
+        "overflowX": 0,
+        "minPriceCartGap": 16.4,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "640": {
+        "overflowX": 0,
+        "minPriceCartGap": 16.4,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "768": {
+        "overflowX": 0,
+        "minPriceCartGap": 60.8,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "1024": {
+        "overflowX": 0,
+        "minPriceCartGap": 117.6,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "1280": {
+        "overflowX": 0,
+        "minPriceCartGap": 16.3,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "1440": {
+        "overflowX": 0,
+        "minPriceCartGap": 16.3,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "1920": {
+        "overflowX": 0,
+        "minPriceCartGap": 16.3,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      }
+    },
+    "/product.html": {
+      "320": {
+        "overflowX": 0,
+        "minPriceCartGap": null,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "375": {
+        "overflowX": 0,
+        "minPriceCartGap": null,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "390": {
+        "overflowX": 0,
+        "minPriceCartGap": null,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "414": {
+        "overflowX": 0,
+        "minPriceCartGap": null,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "640": {
+        "overflowX": 0,
+        "minPriceCartGap": null,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "768": {
+        "overflowX": 0,
+        "minPriceCartGap": 92,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "1024": {
+        "overflowX": 0,
+        "minPriceCartGap": 80.1,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "1280": {
+        "overflowX": 0,
+        "minPriceCartGap": 15.1,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "1440": {
+        "overflowX": 0,
+        "minPriceCartGap": 15.1,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "1920": {
+        "overflowX": 0,
+        "minPriceCartGap": 15.1,
+        "overlaps": 0,
+        "footerGap": 0,
+        "broken": 0
+      }
+    }
+  },
+  "extraPages": {
+    "/contacts.html": {
+      "320": {
+        "overflowX": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "1920": {
+        "overflowX": 0,
+        "footerGap": 0,
+        "broken": 0
+      }
+    },
+    "/404.html": {
+      "320": {
+        "overflowX": 0,
+        "footerGap": 0,
+        "broken": 0
+      },
+      "1920": {
+        "overflowX": 0,
+        "footerGap": 0,
+        "broken": 0
+      }
+    }
+  },
+  "functional": {
+    "home": {
+      "slide2Active": true,
+      "cartBadge": "1",
+      "cartModalOpen": true,
+      "favBadge": "1",
+      "dot2Active": true,
+      "expanded": true,
+      "menuOpen": true,
+      "accordionOpen": true,
+      "subscribeAlert": "Спасибо! Почта test@example.ru добавлена в рассылку."
+    },
+    "catalog": {
+      "filterOpen": true,
+      "gridExpanded": true,
+      "firstPrice": "587440",
+      "visibleSale": 4,
+      "relatedDot2Active": true
+    },
+    "product": {
+      "deliveryActive": true,
+      "pickupExpanded": true,
+      "visibleRows": 1,
+      "cheaperModalOpen": true
+    }
+  },
+  "consoleErrors": [],
+  "failedRequests": []
+}

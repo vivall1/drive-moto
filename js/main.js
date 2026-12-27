@@ -149,7 +149,7 @@ function initHeroSlider() {
 
   const restartAutoplay = () => {
     clearInterval(slideInterval);
-    if (slideCount > 1) {
+    if (slideCount > 1 && !new URLSearchParams(location.search).has('pp')) {
       slideInterval = setInterval(() => showSlide(currentSlide + 1), 6000);
     }
   };
@@ -514,16 +514,50 @@ function initShowMoreButtons() {
   document.querySelectorAll('.btn--more').forEach((btn) => {
     btn.addEventListener('click', () => {
       const container = btn.closest('.popular-products') || btn.closest('.catalog-main') || document;
+      const grid = container.querySelector('.catalog-grid');
+      if (btn.classList.contains('catalog-more-mobile') && grid) {
+        grid.classList.add('is-expanded');
+        btn.style.display = 'none';
+        return;
+      }
+      if (btn.classList.contains('popular-products__more-mobile') || (window.innerWidth <= 640 && container.classList.contains('popular-products'))) {
+        container.classList.add('is-expanded');
+        container.querySelectorAll('.popular-products__grid .product-card').forEach((c) => {
+          c.style.display = '';
+        });
+      }
       const hiddenCards = Array.from(container.querySelectorAll('.product-card--hidden'));
-      if (hiddenCards.length === 0) return;
+      if (hiddenCards.length === 0) {
+        if (window.innerWidth <= 640 && container.classList.contains('popular-products')) {
+          btn.style.display = 'none';
+        }
+        return;
+      }
 
       hiddenCards.slice(0, 4).forEach((card) => {
         card.classList.remove('product-card--hidden');
       });
 
-      if (container.querySelectorAll('.product-card--hidden').length === 0) {
+      if (container.querySelectorAll('.product-card--hidden').length === 0 && window.innerWidth > 640) {
         btn.style.display = 'none';
       }
+    });
+  });
+
+  document.querySelectorAll('.mobile-carousel-dots').forEach((dotsWrap) => {
+    const section = dotsWrap.closest('.popular-products');
+    if (!section) return;
+    const dots = Array.from(dotsWrap.querySelectorAll('.mobile-carousel-dot'));
+    const cards = Array.from(section.querySelectorAll('.popular-products__grid .product-card'));
+    dots.forEach((dot, idx) => {
+      dot.addEventListener('click', () => {
+        dots.forEach((d) => d.classList.remove('mobile-carousel-dot--active'));
+        dot.classList.add('mobile-carousel-dot--active');
+        section.classList.remove('is-expanded');
+        cards.forEach((card, cIdx) => {
+          card.style.display = cIdx === idx ? 'flex' : 'none';
+        });
+      });
     });
   });
 }
@@ -931,4 +965,12 @@ function initProductPage() {
   pickupSearch?.addEventListener('input', filterPickupRows);
   todayCheckbox?.addEventListener('change', filterPickupRows);
   weekCheckbox?.addEventListener('change', filterPickupRows);
+
+  const pickupMoreBtn = document.querySelector('.pickup-table-more');
+  const pickupTable = document.querySelector('.pickup-table');
+  pickupMoreBtn?.addEventListener('click', () => {
+    const expanded = pickupTable?.classList.toggle('is-expanded');
+    pickupMoreBtn.classList.toggle('is-open', Boolean(expanded));
+    pickupMoreBtn.textContent = expanded ? 'Скрыть магазины' : 'Показать все магазины';
+  });
 }

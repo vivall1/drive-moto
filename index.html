@@ -8,9 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=13">
+  <link rel="stylesheet" href="css/style.css?v=21">
 </head>
-<body>
+<body class="page-home">
   <header class="header">
     <div class="container">
       <div class="header__top">
@@ -34,7 +34,7 @@
         <div class="header__user-panel">
           <a href="contacts.html" class="header__address">
             <img src="images/icons/location.svg" alt="">
-            <span>Москва, ул. Науки 25</span>
+            <span>Москва, <span class="header__address-part">ул.</span> Науки 25</span>
           </a>
 
           <div class="header__actions">
@@ -213,7 +213,7 @@
             </div>
 
             <a href="product.html" class="promo-card__title">
-              Лодочный мотор<br>Suzuki DF9.9BRS
+              Лодочный мотор<br><span class="promo-card__title-tail">Suzuki DF9.9BRS</span>
             </a>
 
             <div class="promo-card__footer">
@@ -227,7 +227,7 @@
     <section class="search-block">
       <div class="container">
         <div class="search-block__tabs">
-          <button class="search-block__tab" type="button">Поиск по номеру</button>
+          <button class="search-block__tab" type="button">Поиск по&nbsp; номеру</button>
           <button class="search-block__tab search-block__tab--active" type="button">Поиск по марке</button>
           <button class="search-block__tab" type="button">Поиск по названию товара</button>
         </div>
@@ -379,7 +379,7 @@
               <a href="product.html" class="product-card__image-link">
                 <img src="images/product/prod-vest.png" alt="Спасательный жилет BRP Men's Airflow PFD">
               </a>
-              <a href="product.html" class="product-card__title">Спасательный жилет BRP Men's Airflow PFD</a>
+              <a href="product.html" class="product-card__title">Спасательный жилет BRP <br class="desktop-break">Men's Airflow PFD</a>
               <div class="product-card__bottom">
                 <span class="product-card__price">6 900 ₽</span>
                 <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
@@ -394,7 +394,7 @@
               <a href="product.html" class="product-card__image-link">
                 <img src="images/product/prod-audio-premium.png" alt="BRP Audio-Premium System">
               </a>
-              <a href="product.html" class="product-card__title">BRP Audio-Premium System</a>
+              <a href="product.html" class="product-card__title">BRP Audio-Premium <br class="desktop-break"><span class="product-card__title-tail">System</span></a>
               <div class="product-card__bottom">
                 <span class="product-card__price">68 000 ₽</span>
                 <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
@@ -410,7 +410,7 @@
               <a href="product.html" class="product-card__image-link">
                 <img src="images/product/prod-rescue.png" alt="Спасательное снаряжение">
               </a>
-              <a href="product.html" class="product-card__title">Спасательное снаряжение</a>
+              <a href="product.html" class="product-card__title">Спасательное <br class="desktop-break">снаряжение</a>
               <div class="product-card__bottom">
                 <span class="product-card__status">нет в наличии</span>
                 <button type="button" class="product-card__notify" data-notify-product="Спасательное снаряжение">Сообщить о поступлении</button>
@@ -480,6 +480,12 @@
           </div>
         </div>
 
+        <div class="mobile-carousel-dots" aria-label="Слайды товаров">
+          <button class="mobile-carousel-dot mobile-carousel-dot--active" type="button" data-slide="0" aria-label="Слайд 1"></button>
+          <button class="mobile-carousel-dot" type="button" data-slide="1" aria-label="Слайд 2"></button>
+          <button class="mobile-carousel-dot" type="button" data-slide="2" aria-label="Слайд 3"></button>
+        </div>
+
         <button class="btn btn--more" type="button">ПОКАЗАТЬ ЕЩЕ</button>
       </div>
     </section>
@@ -493,7 +499,7 @@
           </div>
           <div class="promo-banner__body">
             <h2 class="promo-banner__title">
-              СКИДКИ<br>на все запчасти<br>до 70%
+              СКИДКИ <br>на все запчасти<br>до 70%
             </h2>
             <a href="catalog.html#cat=parts" class="promo-banner__btn">ПОСМОТРЕТЬ ВСЕ</a>
           </div>
@@ -564,7 +570,7 @@
               <a href="product.html" class="product-card__image-link">
                 <img src="images/product/prod-key.png" alt="RF D.E.S.S.TM Key">
               </a>
-              <a href="product.html" class="product-card__title">RF D.E.S.S.™ Key</a>
+              <a href="product.html" class="product-card__title">RF D.E.S.S.TM Key</a>
               <div class="product-card__bottom">
                 <span class="product-card__status">нет в наличии</span>
                 <button type="button" class="product-card__notify" data-notify-product="RF D.E.S.S.™ Key">Сообщить о поступлении</button>
@@ -579,7 +585,7 @@
               <a href="product.html" class="product-card__image-link">
                 <img src="images/product/prod-suit.png" alt="Мужской костюм 3мм">
               </a>
-              <a href="product.html" class="product-card__title">Мужской костюм 3мм</a>
+              <a href="product.html" class="product-card__title">Мужской костюм <br class="desktop-break">3мм</a>
               <div class="product-card__bottom">
                 <span class="product-card__price">7 000 ₽</span>
                 <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
@@ -587,6 +593,14 @@
             </article>
           </div>
         </div>
+
+        <div class="mobile-carousel-dots" aria-label="Слайды товаров">
+          <button class="mobile-carousel-dot mobile-carousel-dot--active" type="button" data-slide="0" aria-label="Слайд 1"></button>
+          <button class="mobile-carousel-dot" type="button" data-slide="1" aria-label="Слайд 2"></button>
+          <button class="mobile-carousel-dot" type="button" data-slide="2" aria-label="Слайд 3"></button>
+        </div>
+
+        <button class="btn btn--more popular-products__more-mobile" type="button">ПОКАЗАТЬ ЕЩЕ</button>
       </div>
     </section>
   </main>
@@ -595,9 +609,9 @@
     <div class="container">
       <div class="footer__content">
         <div class="footer__subscribe-col">
-          <h3 class="footer__title">Подпишитесь на нашу рассылку и узнавайте об акциях быстрее</h3>
+          <h3 class="footer__title">Подпишитесь на нашу рассылку <br class="footer__break">и узнавайте об акциях быстрее</h3>
           <form class="subscribe-form" action="#" method="POST" novalidate>
-            <input class="subscribe-form__input" type="email" placeholder="Введите ваш e-mail" required>
+            <input class="subscribe-form__input" type="email" placeholder="Введите ваш e-mail:" required>
             <button class="subscribe-form__btn" type="submit">ОТПРАВИТЬ</button>
           </form>
         </div>
@@ -633,8 +647,8 @@
         <div class="footer__socials">
           <a href="404.html" class="footer__social-link" aria-label="Instagram"><img src="images/icons/instagram.svg" alt="Instagram"></a>
           <a href="404.html" class="footer__social-link" aria-label="ВКонтакте"><img src="images/icons/vk.svg" alt="VK"></a>
-          <a href="404.html" class="footer__social-link" aria-label="Facebook"><img src="images/icons/facebook.svg" alt="Facebook"></a>
-          <a href="404.html" class="footer__social-link" aria-label="YouTube"><img src="images/icons/youtube.svg" alt="YouTube"></a>
+          <a href="404.html" class="footer__social-link" aria-label="Facebook"><img src="images/icons/facebook.svg?v=2" alt="Facebook"></a>
+          <a href="404.html" class="footer__social-link" aria-label="YouTube"><img src="images/icons/youtube.svg?v=2" alt="YouTube"></a>
         </div>
       </div>
 
@@ -646,6 +660,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=2"></script>
+  <script src="js/main.js?v=4"></script>
 </body>
 </html>

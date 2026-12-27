@@ -1,0 +1,350 @@
+{
+  "home/desktop": {
+    "size": [
+      1920,
+      3064
+    ],
+    "mae": 4.95,
+    "match_lt8": 93.5,
+    "match_lt16": 94.6,
+    "match_lt32": 95.8,
+    "diff_pct_ge8": 6.5,
+    "bands": [
+      {
+        "y": "0-612",
+        "mae": 4.02,
+        "match_lt8": 93.1,
+        "match_lt16": 95.3,
+        "match_lt32": 97.0
+      },
+      {
+        "y": "612-1224",
+        "mae": 5.09,
+        "match_lt8": 93.0,
+        "match_lt16": 94.1,
+        "match_lt32": 95.2
+      },
+      {
+        "y": "1224-1836",
+        "mae": 6.59,
+        "match_lt8": 92.0,
+        "match_lt16": 93.4,
+        "match_lt32": 94.9
+      },
+      {
+        "y": "1836-2448",
+        "mae": 3.75,
+        "match_lt8": 95.1,
+        "match_lt16": 95.5,
+        "match_lt32": 96.3
+      },
+      {
+        "y": "2448-3064",
+        "mae": 5.27,
+        "match_lt8": 94.0,
+        "match_lt16": 94.7,
+        "match_lt32": 95.6
+      }
+    ]
+  },
+  "catalog/desktop": {
+    "size": [
+      1920,
+      2554
+    ],
+    "mae": 7.51,
+    "match_lt8": 90.4,
+    "match_lt16": 92.2,
+    "match_lt32": 93.7,
+    "diff_pct_ge8": 9.6,
+    "bands": [
+      {
+        "y": "0-510",
+        "mae": 2.98,
+        "match_lt8": 95.8,
+        "match_lt16": 96.9,
+        "match_lt32": 97.4
+      },
+      {
+        "y": "510-1020",
+        "mae": 11.63,
+        "match_lt8": 85.9,
+        "match_lt16": 87.9,
+        "match_lt32": 90.3
+      },
+      {
+        "y": "1020-1530",
+        "mae": 10.87,
+        "match_lt8": 86.8,
+        "match_lt16": 89.1,
+        "match_lt32": 91.1
+      },
+      {
+        "y": "1530-2040",
+        "mae": 8.98,
+        "match_lt8": 87.0,
+        "match_lt16": 90.4,
+        "match_lt32": 92.3
+      },
+      {
+        "y": "2040-2554",
+        "mae": 3.1,
+        "match_lt8": 96.3,
+        "match_lt16": 96.9,
+        "match_lt32": 97.3
+      }
+    ]
+  },
+  "product/desktop": {
+    "size": [
+      1920,
+      2494
+    ],
+    "mae": 6.81,
+    "match_lt8": 92.6,
+    "match_lt16": 93.7,
+    "match_lt32": 94.5,
+    "diff_pct_ge8": 7.4,
+    "bands": [
+      {
+        "y": "0-498",
+        "mae": 7.74,
+        "match_lt8": 91.9,
+        "match_lt16": 92.8,
+        "match_lt32": 93.7
+      },
+      {
+        "y": "498-996",
+        "mae": 9.65,
+        "match_lt8": 90.3,
+        "match_lt16": 91.1,
+        "match_lt32": 92.0
+      },
+      {
+        "y": "996-1494",
+        "mae": 6.85,
+        "match_lt8": 91.4,
+        "match_lt16": 93.8,
+        "match_lt32": 94.6
+      },
+      {
+        "y": "1494-1992",
+        "mae": 5.22,
+        "match_lt8": 94.2,
+        "match_lt16": 95.0,
+        "match_lt32": 96.0
+      },
+      {
+        "y": "1992-2494",
+        "mae": 4.62,
+        "match_lt8": 95.0,
+        "match_lt16": 95.7,
+        "match_lt32": 96.3
+      }
+    ]
+  },
+  "home/mobile": {
+    "size": [
+      320,
+      4100
+    ],
+    "mae": 13.5,
+    "match_lt8": 85.9,
+    "match_lt16": 87.7,
+    "match_lt32": 89.3,
+    "diff_pct_ge8": 14.1,
+    "bands": [
+      {
+        "y": "0-820",
+        "mae": 10.87,
+        "match_lt8": 89.0,
+        "match_lt16": 90.6,
+        "match_lt32": 91.8
+      },
+      {
+        "y": "820-1640",
+        "mae": 15.66,
+        "match_lt8": 82.5,
+        "match_lt16": 84.2,
+        "match_lt32": 86.1
+      },
+      {
+        "y": "1640-2460",
+        "mae": 17.16,
+        "match_lt8": 84.1,
+        "match_lt16": 85.6,
+        "match_lt32": 87.3
+      },
+      {
+        "y": "2460-3280",
+        "mae": 12.34,
+        "match_lt8": 86.5,
+        "match_lt16": 88.0,
+        "match_lt32": 89.8
+      },
+      {
+        "y": "3280-4100",
+        "mae": 11.45,
+        "match_lt8": 87.7,
+        "match_lt16": 90.2,
+        "match_lt32": 91.4
+      }
+    ]
+  },
+  "catalog/mobile": {
+    "size": [
+      320,
+      3024
+    ],
+    "mae": 13.39,
+    "match_lt8": 84.0,
+    "match_lt16": 87.2,
+    "match_lt32": 89.7,
+    "diff_pct_ge8": 16.0,
+    "bands": [
+      {
+        "y": "0-604",
+        "mae": 11.69,
+        "match_lt8": 82.5,
+        "match_lt16": 88.2,
+        "match_lt32": 90.3
+      },
+      {
+        "y": "604-1208",
+        "mae": 15.61,
+        "match_lt8": 83.3,
+        "match_lt16": 85.0,
+        "match_lt32": 87.8
+      },
+      {
+        "y": "1208-1812",
+        "mae": 17.51,
+        "match_lt8": 77.1,
+        "match_lt16": 82.5,
+        "match_lt32": 87.1
+      },
+      {
+        "y": "1812-2416",
+        "mae": 14.12,
+        "match_lt8": 85.8,
+        "match_lt16": 87.0,
+        "match_lt32": 89.4
+      },
+      {
+        "y": "2416-3024",
+        "mae": 8.03,
+        "match_lt8": 91.1,
+        "match_lt16": 93.2,
+        "match_lt32": 94.0
+      }
+    ]
+  },
+  "product/mobile": {
+    "size": [
+      320,
+      3816
+    ],
+    "mae": 12.57,
+    "match_lt8": 87.4,
+    "match_lt16": 89.3,
+    "match_lt32": 90.8,
+    "diff_pct_ge8": 12.6,
+    "bands": [
+      {
+        "y": "0-763",
+        "mae": 19.48,
+        "match_lt8": 79.5,
+        "match_lt16": 81.3,
+        "match_lt32": 84.1
+      },
+      {
+        "y": "763-1526",
+        "mae": 8.29,
+        "match_lt8": 91.7,
+        "match_lt16": 93.0,
+        "match_lt32": 94.1
+      },
+      {
+        "y": "1526-2289",
+        "mae": 15.95,
+        "match_lt8": 84.2,
+        "match_lt16": 85.6,
+        "match_lt32": 87.8
+      },
+      {
+        "y": "2289-3052",
+        "mae": 11.77,
+        "match_lt8": 87.7,
+        "match_lt16": 91.7,
+        "match_lt32": 92.6
+      },
+      {
+        "y": "3052-3816",
+        "mae": 7.35,
+        "match_lt8": 93.7,
+        "match_lt16": 94.8,
+        "match_lt32": 95.3
+      }
+    ]
+  },
+  "menu/mobile": {
+    "size": [
+      320,
+      1170
+    ],
+    "mae": 40.46,
+    "match_lt8": 69.0,
+    "match_lt16": 69.5,
+    "match_lt32": 70.3,
+    "diff_pct_ge8": 31.0,
+    "bands": [
+      {
+        "y": "0-234",
+        "mae": 44.7,
+        "match_lt8": 67.4,
+        "match_lt16": 68.5,
+        "match_lt32": 69.6
+      },
+      {
+        "y": "234-468",
+        "mae": 46.79,
+        "match_lt8": 66.8,
+        "match_lt16": 67.4,
+        "match_lt32": 68.5
+      },
+      {
+        "y": "468-702",
+        "mae": 37.29,
+        "match_lt8": 68.6,
+        "match_lt16": 69.0,
+        "match_lt32": 69.8
+      },
+      {
+        "y": "702-936",
+        "mae": 37.38,
+        "match_lt8": 68.7,
+        "match_lt16": 69.2,
+        "match_lt32": 70.1
+      },
+      {
+        "y": "936-1170",
+        "mae": 36.16,
+        "match_lt8": 73.2,
+        "match_lt16": 73.4,
+        "match_lt32": 73.8
+      }
+    ],
+    "panel_only": {
+      "region": "x=0..243",
+      "mae": 11.13,
+      "match_lt8": 90.8,
+      "match_lt16": 91.5,
+      "match_lt32": 92.6
+    },
+    "backdrop_only": {
+      "region": "x=243..320",
+      "mae": 133.03,
+      "match_lt8": 0.0
+    }
+  }
+}

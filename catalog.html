@@ -8,9 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=13">
+  <link rel="stylesheet" href="css/style.css?v=21">
 </head>
-<body>
+<body class="page-catalog">
   <header class="header">
     <div class="container">
       <div class="header__top">
@@ -485,6 +485,8 @@
             По выбранным параметрам товары не найдены. Попробуйте сбросить фильтры.
           </p>
 
+          <button class="btn btn--more catalog-more-mobile" type="button">ПОКАЗАТЬ ЕЩЕ</button>
+
           <nav class="pagination" aria-label="Пагинация">
             <ul class="pagination__list">
               <li class="pagination__item pagination__item--active"><a href="#page=1" class="pagination__link">1</a></li>
@@ -498,6 +500,79 @@
           </nav>
         </div>
       </div>
+
+      <section class="popular-products catalog-related-mobile">
+        <div class="popular-products__header">
+          <h2 class="popular-products__title">С этим товаром покупают</h2>
+          <ul class="popular-products__tabs">
+            <li class="popular-products__tab popular-products__tab--active" data-tab="parts">запчасти</li>
+            <li class="popular-products__tab" data-tab="motors">моторы</li>
+            <li class="popular-products__tab" data-tab="tires">шины</li>
+            <li class="popular-products__tab" data-tab="electronics">электроника</li>
+            <li class="popular-products__tab" data-tab="tools">инструменты</li>
+            <li class="popular-products__tab" data-tab="accessories">аксессуары</li>
+          </ul>
+        </div>
+
+        <div class="popular-products__carousel">
+          <div class="popular-products__grid">
+            <article class="product-card product-card--out-of-stock" data-id="acc-1" data-price="0">
+              <span class="product-card__badge product-card__badge--sale">SALE</span>
+              <span class="product-card__quick-view">посмотреть товар</span>
+              <button class="btn-favorite" type="button" aria-label="Добавить в избранное">
+                <svg width="24" height="22" viewBox="-1 -1 26 24" fill="none"><path d="M12 8.22892C12.234 7.10892 13.547 1.99992 17.382 1.99992C19.602 1.99992 22 3.55092 22 7.00292C22 10.9099 18.373 15.4729 12 19.6319C5.627 15.4729 2 10.9099 2 7.00292C2 3.51892 4.369 1.99792 6.577 1.99792C10.5 1.99792 11.722 7.12392 12 8.22892ZM0 7.00292C0 11.0709 3.06 16.4839 12 21.9999C20.94 16.4839 24 11.0709 24 7.00292C24 -0.959077 14.352 -2.02508 12 3.26592C9.662 -1.99608 0 -1.00408 0 7.00292Z" fill="#2F3035"/></svg>
+              </button>
+              <a href="product.html" class="product-card__image-link">
+                <img src="images/product/prod-audio.png" alt="BRP Audio-портативная система">
+              </a>
+              <a href="product.html" class="product-card__title">BRP Audio-портативная система</a>
+              <div class="product-card__bottom">
+                <span class="product-card__status">нет в наличии</span>
+                <button type="button" class="product-card__notify" data-notify-product="BRP Audio-портативная система">Сообщить о поступлении</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-id="acc-2" data-price="45800">
+              <span class="product-card__quick-view">посмотреть товар</span>
+              <button class="btn-favorite" type="button" aria-label="Добавить в избранное">
+                <svg width="24" height="22" viewBox="-1 -1 26 24" fill="none"><path d="M12 8.22892C12.234 7.10892 13.547 1.99992 17.382 1.99992C19.602 1.99992 22 3.55092 22 7.00292C22 10.9099 18.373 15.4729 12 19.6319C5.627 15.4729 2 10.9099 2 7.00292C2 3.51892 4.369 1.99792 6.577 1.99792C10.5 1.99792 11.722 7.12392 12 8.22892ZM0 7.00292C0 11.0709 3.06 16.4839 12 21.9999C20.94 16.4839 24 11.0709 24 7.00292C24 -0.959077 14.352 -2.02508 12 3.26592C9.662 -1.99608 0 -1.00408 0 7.00292Z" fill="#2F3035"/></svg>
+              </button>
+              <a href="product.html" class="product-card__image-link">
+                <img src="images/product/prod-garmin.png" alt="Garmin Echomap Plus 62cv">
+              </a>
+              <a href="product.html" class="product-card__title">Garmin Echomap Plus 62cv</a>
+              <div class="product-card__bottom">
+                <span class="product-card__price">45 800 ₽</span>
+                <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
+              </div>
+            </article>
+
+            <article class="product-card product-card--out-of-stock" data-id="acc-3" data-price="0">
+              <span class="product-card__badge product-card__badge--sale">SALE</span>
+              <span class="product-card__quick-view">посмотреть товар</span>
+              <button class="btn-favorite" type="button" aria-label="Добавить в избранное">
+                <svg width="24" height="22" viewBox="-1 -1 26 24" fill="none"><path d="M12 8.22892C12.234 7.10892 13.547 1.99992 17.382 1.99992C19.602 1.99992 22 3.55092 22 7.00292C22 10.9099 18.373 15.4729 12 19.6319C5.627 15.4729 2 10.9099 2 7.00292C2 3.51892 4.369 1.99792 6.577 1.99792C10.5 1.99792 11.722 7.12392 12 8.22892ZM0 7.00292C0 11.0709 3.06 16.4839 12 21.9999C20.94 16.4839 24 11.0709 24 7.00292C24 -0.959077 14.352 -2.02508 12 3.26592C9.662 -1.99608 0 -1.00408 0 7.00292Z" fill="#2F3035"/></svg>
+              </button>
+              <a href="product.html" class="product-card__image-link">
+                <img src="images/product/prod-key.png" alt="RF D.E.S.S.TM Key">
+              </a>
+              <a href="product.html" class="product-card__title">RF D.E.S.S.™ Key</a>
+              <div class="product-card__bottom">
+                <span class="product-card__status">нет в наличии</span>
+                <button type="button" class="product-card__notify" data-notify-product="RF D.E.S.S.™ Key">Сообщить о поступлении</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="mobile-carousel-dots" aria-label="Слайды товаров">
+          <button class="mobile-carousel-dot mobile-carousel-dot--active" type="button" data-slide="0" aria-label="Слайд 1"></button>
+          <button class="mobile-carousel-dot" type="button" data-slide="1" aria-label="Слайд 2"></button>
+          <button class="mobile-carousel-dot" type="button" data-slide="2" aria-label="Слайд 3"></button>
+        </div>
+
+        <button class="btn btn--more popular-products__more-mobile" type="button">ПОКАЗАТЬ ЕЩЕ</button>
+      </section>
     </div>
   </main>
 
@@ -543,8 +618,8 @@
         <div class="footer__socials">
           <a href="404.html" class="footer__social-link" aria-label="Instagram"><img src="images/icons/instagram.svg" alt="Instagram"></a>
           <a href="404.html" class="footer__social-link" aria-label="ВКонтакте"><img src="images/icons/vk.svg" alt="VK"></a>
-          <a href="404.html" class="footer__social-link" aria-label="Facebook"><img src="images/icons/facebook.svg" alt="Facebook"></a>
-          <a href="404.html" class="footer__social-link" aria-label="YouTube"><img src="images/icons/youtube.svg" alt="YouTube"></a>
+          <a href="404.html" class="footer__social-link" aria-label="Facebook"><img src="images/icons/facebook.svg?v=2" alt="Facebook"></a>
+          <a href="404.html" class="footer__social-link" aria-label="YouTube"><img src="images/icons/youtube.svg?v=2" alt="YouTube"></a>
         </div>
       </div>
 
@@ -556,6 +631,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=2"></script>
+  <script src="js/main.js?v=3"></script>
 </body>
 </html>
