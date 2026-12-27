@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DRIVE MOTO - Интернет-магазин водного транспорта и мототехники</title>
+  <link rel="icon" href="images/icons/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=13">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header__top">
+        <button class="header__burger" type="button" aria-label="Открыть меню">
+          <img src="images/icons/burger.svg" alt="Меню">
+        </button>
+
+        <nav class="header__nav-wrap" aria-label="Основная навигация">
+          <ul class="header__nav">
+            <li class="header__nav-item"><a href="404.html" class="header__nav-link">Магазины</a></li>
+            <li class="header__nav-item"><a href="404.html" class="header__nav-link">Акции</a></li>
+            <li class="header__nav-item"><a href="404.html" class="header__nav-link">Доставка и оплата</a></li>
+          </ul>
+        </nav>
+
+        <a href="index.html" class="header__logo" aria-label="DRIVE MOTO Главная">
+          <img class="header__logo-img--desktop" src="images/icons/logo.svg" alt="DRIVE MOTO">
+          <img class="header__logo-img--mobile" src="images/icons/logo-mobile.png" alt="DRIVE MOTO">
+        </a>
+
+        <div class="header__user-panel">
+          <a href="contacts.html" class="header__address">
+            <img src="images/icons/location.svg" alt="">
+            <span>Москва, ул. Науки 25</span>
+          </a>
+
+          <div class="header__actions">
+            <button class="header__action-btn" type="button" data-open-favorites aria-label="Избранное">
+              <img src="images/icons/heart.svg" alt="Избранное">
+              <span class="header__action-badge" data-favorites-badge>0</span>
+            </button>
+            <a href="404.html" class="header__action-btn" aria-label="Личный кабинет">
+              <img src="images/icons/user.svg" alt="Профиль">
+            </a>
+            <button class="header__action-btn" type="button" data-open-cart aria-label="Корзина">
+              <img src="images/icons/cart.svg" alt="Корзина">
+              <span class="header__cart-badge">0</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <ul class="header__mobile-links">
+      <li><a href="404.html">Магазины</a></li>
+      <li><a href="404.html">Акции</a></li>
+      <li><a href="404.html">Доставка и оплата</a></li>
+    </ul>
+
+    <div class="header__categories">
+      <div class="container">
+        <ul class="menu-categories">
+          <li class="menu-categories__item"><a href="catalog.html#cat=quad" class="menu-categories__link">Квадроциклы</a></li>
+          <li class="menu-categories__item"><a href="catalog.html#cat=boats" class="menu-categories__link">Катера</a></li>
+          <li class="menu-categories__item menu-categories__item--active"><a href="catalog.html#cat=jetski" class="menu-categories__link">Гидроциклы</a></li>
+          <li class="menu-categories__item"><a href="catalog.html#cat=inflatable" class="menu-categories__link">Лодки</a></li>
+          <li class="menu-categories__item"><a href="catalog.html#cat=allterrain" class="menu-categories__link">Вездеходы</a></li>
+          <li class="menu-categories__item"><a href="catalog.html#cat=snowmobile" class="menu-categories__link">Снегоходы</a></li>
+          <li class="menu-categories__item"><a href="catalog.html#cat=engines" class="menu-categories__link">Двигатели</a></li>
+          <li class="menu-categories__item"><a href="catalog.html#cat=parts" class="menu-categories__link">Запчасти</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" aria-label="Мобильное меню">
+    <div class="mobile-menu__top">
+      <button class="mobile-menu__close" type="button" aria-label="Закрыть меню">
+        <img src="images/icons/close.svg" alt="Закрыть">
+      </button>
+    </div>
+    <ul class="mobile-menu__list">
+      <li class="mobile-menu__item"><a href="404.html" class="mobile-menu__link"><img src="images/icons/user.svg" alt=""><span>Войти</span></a></li>
+      <li class="mobile-menu__item"><a href="404.html" class="mobile-menu__link"><img src="images/icons/user.svg" alt=""><span>Регистрация</span></a></li>
+      <li class="mobile-menu__item"><button class="mobile-menu__link" type="button" data-open-favorites style="width:100%;border:none;background:none;cursor:pointer;text-align:left;"><img src="images/icons/heart.svg" alt=""><span>Избранное</span></button></li>
+      <li class="mobile-menu__item"><button class="mobile-menu__link" type="button" data-open-cart style="width:100%;border:none;background:none;cursor:pointer;text-align:left;"><img src="images/icons/cart.svg" alt=""><span>Корзина</span></button></li>
+      <li class="mobile-menu__item"><a href="404.html" class="mobile-menu__link"><img src="images/icons/store.svg" alt=""><span>Магазины</span></a></li>
+      <li class="mobile-menu__item"><a href="404.html" class="mobile-menu__link"><img src="images/icons/promo.svg" alt=""><span>Акции</span></a></li>
+      <li class="mobile-menu__item"><a href="404.html" class="mobile-menu__link"><img src="images/icons/delivery.svg" alt=""><span>Доставка и оплата</span></a></li>
+      <li class="mobile-menu__item"><a href="catalog.html#cat=quad" class="mobile-menu__link mobile-menu__link--indent">Квадроциклы</a></li>
+      <li class="mobile-menu__item"><a href="catalog.html#cat=boats" class="mobile-menu__link mobile-menu__link--indent">Катера</a></li>
+      <li class="mobile-menu__item"><a href="catalog.html#cat=jetski" class="mobile-menu__link mobile-menu__link--indent mobile-menu__link--active">Гидроциклы</a></li>
+      <li class="mobile-menu__item"><a href="catalog.html#cat=inflatable" class="mobile-menu__link mobile-menu__link--indent">Лодки</a></li>
+      <li class="mobile-menu__item"><a href="catalog.html#cat=allterrain" class="mobile-menu__link mobile-menu__link--indent">Вездеходы</a></li>
+      <li class="mobile-menu__item"><a href="catalog.html#cat=snowmobile" class="mobile-menu__link mobile-menu__link--indent">Снегоходы</a></li>
+      <li class="mobile-menu__item"><a href="catalog.html#cat=engines" class="mobile-menu__link mobile-menu__link--indent">Двигатели</a></li>
+      <li class="mobile-menu__item"><a href="catalog.html#cat=parts" class="mobile-menu__link mobile-menu__link--indent">Запчасти</a></li>
+    </ul>
+    <a href="contacts.html" class="mobile-menu__address">Москва,<br>ул. Науки 25</a>
+  </nav>
+  <div class="mobile-overlay"></div>
+
+  <main>
+    <h1 class="visually-hidden">Интернет-магазин водного транспорта и мототехники DRIVE MOTO</h1>
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero__row">
+          <div class="hero__slider">
+            <div class="hero-slider">
+              <button class="hero-slider__arrow hero-slider__arrow--prev" type="button" aria-label="Предыдущий слайд">
+                <svg width="16" height="29" viewBox="0 0 16 29" fill="none">
+                  <path d="M14.5 1.5L1.5 14.5L14.5 27.5" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <button class="hero-slider__arrow hero-slider__arrow--next" type="button" aria-label="Следующий слайд">
+                <svg width="16" height="29" viewBox="0 0 16 29" fill="none">
+                  <path d="M1.5 1.5L14.5 14.5L1.5 27.5" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+
+              <div class="hero-slider__slides">
+                <div class="hero-slider__slide hero-slider__slide--active">
+                  <img src="images/product/hero-slide1.jpg" alt="Почувствуй скорость и экстрим">
+                </div>
+
+                <div class="hero-slider__slide hero-slider__slide--promo">
+                  <div class="hero-slider__content">
+                    <span class="hero-slider__eyebrow">Новинки сезона</span>
+                    <h2 class="hero-slider__title">Гидроциклы BRP Sea-Doo</h2>
+                    <p class="hero-slider__text">Официальная гарантия, тест-драйв и доставка по всей России.</p>
+                    <a href="catalog.html#cat=jetski" class="hero-slider__cta">Перейти в каталог</a>
+                  </div>
+                  <div class="hero-slider__media">
+                    <img src="images/product/hidro-large.png" alt="Гидроцикл BRP Sea-Doo">
+                  </div>
+                </div>
+
+                <div class="hero-slider__slide hero-slider__slide--promo hero-slider__slide--slate">
+                  <div class="hero-slider__content">
+                    <span class="hero-slider__eyebrow">В наличии</span>
+                    <h2 class="hero-slider__title">Квадроциклы для бездорожья</h2>
+                    <p class="hero-slider__text">Полноприводные модели для активного отдыха и работы.</p>
+                    <a href="catalog.html#cat=quad" class="hero-slider__cta">Выбрать модель</a>
+                  </div>
+                  <div class="hero-slider__media">
+                    <img src="images/product/cat-quad.png" alt="Квадроциклы">
+                  </div>
+                </div>
+
+                <div class="hero-slider__slide hero-slider__slide--promo hero-slider__slide--teal">
+                  <div class="hero-slider__content">
+                    <span class="hero-slider__eyebrow">Водный сезон</span>
+                    <h2 class="hero-slider__title">Катера и моторные лодки</h2>
+                    <p class="hero-slider__text">Комфортные прогулки и рыбалка на любой воде.</p>
+                    <a href="catalog.html#cat=boats" class="hero-slider__cta">Смотреть все</a>
+                  </div>
+                  <div class="hero-slider__media">
+                    <img src="images/product/cat-boat.png" alt="Катера">
+                  </div>
+                </div>
+
+                <div class="hero-slider__slide hero-slider__slide--promo">
+                  <div class="hero-slider__content">
+                    <span class="hero-slider__eyebrow">Зимняя техника</span>
+                    <h2 class="hero-slider__title">Снегоходы со скидкой</h2>
+                    <p class="hero-slider__text">Подготовка к сезону, экипировка и сервис у дилера.</p>
+                    <a href="catalog.html#cat=snowmobile" class="hero-slider__cta">Подробнее</a>
+                  </div>
+                  <div class="hero-slider__media">
+                    <img src="images/product/cat-snowmobile.png" alt="Снегоходы">
+                  </div>
+                </div>
+
+                <div class="hero-slider__slide hero-slider__slide--promo hero-slider__slide--slate">
+                  <div class="hero-slider__content">
+                    <span class="hero-slider__eyebrow">Спецпредложение</span>
+                    <h2 class="hero-slider__title">Вездеходы нового поколения</h2>
+                    <p class="hero-slider__text">Надёжные машины для самых сложных маршрутов.</p>
+                    <a href="catalog.html#cat=allterrain" class="hero-slider__cta">В каталог</a>
+                  </div>
+                  <div class="hero-slider__media">
+                    <img src="images/product/cat-allterrain.png" alt="Вездеходы">
+                  </div>
+                </div>
+              </div>
+
+              <div class="hero-slider__pagination">
+                <button class="hero-slider__dot hero-slider__dot--active" type="button" aria-label="Слайд 1"></button>
+                <button class="hero-slider__dot" type="button" aria-label="Слайд 2"></button>
+                <button class="hero-slider__dot" type="button" aria-label="Слайд 3"></button>
+                <button class="hero-slider__dot" type="button" aria-label="Слайд 4"></button>
+                <button class="hero-slider__dot" type="button" aria-label="Слайд 5"></button>
+                <button class="hero-slider__dot" type="button" aria-label="Слайд 6"></button>
+              </div>
+            </div>
+          </div>
+
+          <article class="promo-card">
+            <div class="promo-card__top">
+              <span class="promo-card__badge">АКЦИЯ</span>
+              <div class="promo-card__prices">
+                <span class="promo-card__price-old">225 000 ₽</span>
+                <span class="promo-card__price-current">190 000 ₽</span>
+              </div>
+            </div>
+
+            <div class="promo-card__image-wrap">
+              <img src="images/product/promo-motor.png" alt="Лодочный мотор Suzuki DF9.9BRS">
+            </div>
+
+            <a href="product.html" class="promo-card__title">
+              Лодочный мотор<br>Suzuki DF9.9BRS
+            </a>
+
+            <div class="promo-card__footer">
+              Акция действует до <span>31.08.2020</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="search-block">
+      <div class="container">
+        <div class="search-block__tabs">
+          <button class="search-block__tab" type="button">Поиск по номеру</button>
+          <button class="search-block__tab search-block__tab--active" type="button">Поиск по марке</button>
+          <button class="search-block__tab" type="button">Поиск по названию товара</button>
+        </div>
+
+        <form class="search-block__form" action="catalog.html" method="GET">
+          <input
+            class="search-block__input"
+            type="text"
+            name="query"
+            placeholder="Введите марку"
+            required
+          >
+          <button class="search-block__btn" type="submit" aria-label="Искать">
+            <span class="search-block__btn-text">ИСКАТЬ</span>
+            <img class="search-block__btn-icon" src="images/icons/search-dark.svg" alt="">
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <section class="categories">
+      <div class="container">
+        <div class="categories__grid">
+          <a href="catalog.html#cat=quad" class="category-card">
+            <div class="category-card__info">
+              <h2 class="category-card__title">Квадроциклы</h2>
+              <span class="category-card__link">
+                Подробнее
+                <svg viewBox="0 0 8 12" fill="none"><path d="M1.5 1.5L6.5 6L1.5 10.5" stroke="#C4C4C4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <div class="category-card__image">
+              <img src="images/product/cat-quad.png" alt="Квадроциклы">
+            </div>
+          </a>
+
+          <a href="catalog.html#cat=jetski" class="category-card">
+            <div class="category-card__info">
+              <h2 class="category-card__title">Гидроциклы</h2>
+              <span class="category-card__link">
+                Подробнее
+                <svg viewBox="0 0 8 12" fill="none"><path d="M1.5 1.5L6.5 6L1.5 10.5" stroke="#C4C4C4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <div class="category-card__image">
+              <img src="images/product/cat-jetski.png" alt="Гидроциклы">
+            </div>
+          </a>
+
+          <a href="catalog.html#cat=boats" class="category-card">
+            <div class="category-card__info">
+              <h2 class="category-card__title">Катера</h2>
+              <span class="category-card__link">
+                Подробнее
+                <svg viewBox="0 0 8 12" fill="none"><path d="M1.5 1.5L6.5 6L1.5 10.5" stroke="#C4C4C4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <div class="category-card__image">
+              <img src="images/product/cat-boat.png" alt="Катера">
+            </div>
+          </a>
+
+          <a href="catalog.html#cat=snowmobile" class="category-card">
+            <div class="category-card__info">
+              <h2 class="category-card__title">Снегоходы</h2>
+              <span class="category-card__link">
+                Подробнее
+                <svg viewBox="0 0 8 12" fill="none"><path d="M1.5 1.5L6.5 6L1.5 10.5" stroke="#C4C4C4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <div class="category-card__image">
+              <img src="images/product/cat-snowmobile.png" alt="Снегоходы">
+            </div>
+          </a>
+
+          <a href="catalog.html#cat=allterrain" class="category-card">
+            <div class="category-card__info">
+              <h2 class="category-card__title">Вездеходы</h2>
+              <span class="category-card__link">
+                Подробнее
+                <svg viewBox="0 0 8 12" fill="none"><path d="M1.5 1.5L6.5 6L1.5 10.5" stroke="#C4C4C4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <div class="category-card__image">
+              <img src="images/product/cat-allterrain.png" alt="Вездеходы">
+            </div>
+          </a>
+
+          <a href="catalog.html#cat=engines" class="category-card">
+            <div class="category-card__info">
+              <h2 class="category-card__title">Двигатели</h2>
+              <span class="category-card__link">
+                Подробнее
+                <svg viewBox="0 0 8 12" fill="none"><path d="M1.5 1.5L6.5 6L1.5 10.5" stroke="#C4C4C4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <div class="category-card__image">
+              <img src="images/product/cat-engine.png" alt="Двигатели">
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="popular-products">
+      <div class="container">
+        <div class="popular-products__header">
+          <h2 class="popular-products__title">Популярные товары</h2>
+          <ul class="popular-products__tabs">
+            <li class="popular-products__tab popular-products__tab--active">запчасти</li>
+            <li class="popular-products__tab">моторы</li>
+            <li class="popular-products__tab">шины</li>
+            <li class="popular-products__tab">электроника</li>
+            <li class="popular-products__tab">инструменты</li>
+            <li class="popular-products__tab">аксессуары</li>
+          </ul>
+        </div>
+
+        <div class="popular-products__carousel">
+          <button class="carousel-arrow carousel-arrow--prev" type="button" aria-label="Назад">
+            <svg viewBox="0 0 16 29" fill="none"><path d="M14.5 1.5L1.5 14.5L14.5 27.5" stroke="#C4C4C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="carousel-arrow carousel-arrow--next" type="button" aria-label="Вперед">
+            <svg viewBox="0 0 16 29" fill="none"><path d="M1.5 1.5L14.5 14.5L1.5 27.5" stroke="#C4C4C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div class="popular-products__grid">
+            <article class="product-card" data-id="pop-1" data-price="9800">
+              <span class="product-card__quick-view">посмотреть товар</span>
+              <button class="btn-favorite" type="button" aria-label="Добавить в избранное">
+                <svg width="24" height="22" viewBox="-1 -1 26 24" fill="none"><path d="M12 8.22892C12.234 7.10892 13.547 1.99992 17.382 1.99992C19.602 1.99992 22 3.55092 22 7.00292C22 10.9099 18.373 15.4729 12 19.6319C5.627 15.4729 2 10.9099 2 7.00292C2 3.51892 4.369 1.99792 6.577 1.99792C10.5 1.99792 11.722 7.12392 12 8.22892ZM0 7.00292C0 11.0709 3.06 16.4839 12 21.9999C20.94 16.4839 24 11.0709 24 7.00292C24 -0.959077 14.352 -2.02508 12 3.26592C9.662 -1.99608 0 -1.00408 0 7.00292Z" fill="#2F3035"/></svg>
+              </button>
+              <a href="product.html" class="product-card__image-link">
+                <img src="images/product/prod-backpack.png" alt="Водонепроницаемый Рюкзак">
+              </a>
+              <a href="product.html" class="product-card__title">Водонепроницаемый Рюкзак</a>
+              <div class="product-card__bottom">
+                <span class="product-card__price">9 800 ₽</span>
+                <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
+              </div>
+            </article>
+
+            <article class="product-card" data-id="pop-2" data-price="6900">
+              <span class="product-card__badge product-card__badge--sale">SALE</span>
+              <span class="product-card__quick-view">посмотреть товар</span>
+              <button class="btn-favorite" type="button" aria-label="Добавить в избранное">
+                <svg width="24" height="22" viewBox="-1 -1 26 24" fill="none"><path d="M12 8.22892C12.234 7.10892 13.547 1.99992 17.382 1.99992C19.602 1.99992 22 3.55092 22 7.00292C22 10.9099 18.373 15.4729 12 19.6319C5.627 15.4729 2 10.9099 2 7.00292C2 3.51892 4.369 1.99792 6.577 1.99792C10.5 1.99792 11.722 7.12392 12 8.22892ZM0 7.00292C0 11.0709 3.06 16.4839 12 21.9999C20.94 16.4839 24 11.0709 24 7.00292C24 -0.959077 14.352 -2.02508 12 3.26592C9.662 -1.99608 0 -1.00408 0 7.00292Z" fill="#2F3035"/></svg>
+              </button>
+              <a href="product.html" class="product-card__image-link">
+                <img src="images/product/prod-vest.png" alt="Спасательный жилет BRP Men's Airflow PFD">
+              </a>
+              <a href="product.html" class="product-card__title">Спасательный жилет BRP Men's Airflow PFD</a>
+              <div class="product-card__bottom">
+                <span class="product-card__price">6 900 ₽</span>
+                <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
+              </div>
+            </article>
+
+            <article class="product-card" data-id="pop-3" data-price="68000">
+              <span class="product-card__quick-view">посмотреть товар</span>
+              <button class="btn-favorite" type="button" aria-label="Добавить в избранное">
+                <svg width="24" height="22" viewBox="-1 -1 26 24" fill="none"><path d="M12 8.22892C12.234 7.10892 13.547 1.99992 17.382 1.99992C19.602 1.99992 22 3.55092 22 7.00292C22 10.9099 18.373 15.4729 12 19.6319C5.627 15.4729 2 10.9099 2 7.00292C2 3.51892 4.369 1.99792 6.577 1.99792C10.5 1.99792 11.722 7.12392 12 8.22892ZM0 7.00292C0 11.0709 3.06 16.4839 12 21.9999C20.94 16.4839 24 11.0709 24 7.00292C24 -0.959077 14.352 -2.02508 12 3.26592C9.662 -1.99608 0 -1.00408 0 7.00292Z" fill="#2F3035"/></svg>
+              </button>
+              <a href="product.html" class="product-card__image-link">
+                <img src="images/product/prod-audio-premium.png" alt="BRP Audio-Premium System">
+              </a>
+              <a href="product.html" class="product-card__title">BRP Audio-Premium System</a>
+              <div class="product-card__bottom">
+                <span class="product-card__price">68 000 ₽</span>
+                <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
+              </div>
+            </article>
+
+            <article class="product-card product-card--out-of-stock" data-id="pop-4" data-price="0">
+              <span class="product-card__badge product-card__badge--sale">SALE</span>
+              <span class="product-card__quick-view">посмотреть товар</span>
+              <button class="btn-favorite" type="button" aria-label="Добавить в избранное">
+                <svg width="24" height="22" viewBox="-1 -1 26 24" fill="none"><path d="M12 8.22892C12.234 7.10892 13.547 1.99992 17.382 1.99992C19.602 1.99992 22 3.55092 22 7.00292C22 10.9099 18.373 15.4729 12 19.6319C5.627 15.4729 2 10.9099 2 7.00292C2 3.51892 4.369 1.99792 6.577 1.99792C10.5 1.99792 11.722 7.12392 12 8.22892ZM0 7.00292C0 11.0709 3.06 16.4839 12 21.9999C20.94 16.4839 24 11.0709 24 7.00292C24 -0.959077 14.352 -2.02508 12 3.26592C9.662 -1.99608 0 -1.00408 0 7.00292Z" fill="#2F3035"/></svg>
+              </button>
+              <a href="product.html" class="product-card__image-link">
+                <img src="images/product/prod-rescue.png" alt="Спасательное снаряжение">
+              </a>
+              <a href="product.html" class="product-card__title">Спасательное снаряжение</a>
+              <div class="product-card__bottom">
+                <span class="product-card__status">нет в наличии</span>
+                <button type="button" class="product-card__notify" data-notify-product="Спасательное снаряжение">Сообщить о поступлении</button>
+              </div>
+            </article>
+
+            <article class="product-card product-card--hidden" data-id="js-1" data-price="1049500">
+              <span class="product-card__quick-view">посмотреть товар</span>
+              <button class="btn-favorite" type="button" aria-label="Добавить в избранное">
+                <svg width="24" height="22" viewBox="-1 -1 26 24" fill="none"><path d="M12 8.22892C12.234 7.10892 13.547 1.99992 17.382 1.99992C19.602 1.99992 22 3.55092 22 7.00292C22 10.9099 18.373 15.4729 12 19.6319C5.627 15.4729 2 10.9099 2 7.00292C2 3.51892 4.369 1.99792 6.577 1.99792C10.5 1.99792 11.722 7.12392 12 8.22892ZM0 7.00292C0 11.0709 3.06 16.4839 12 21.9999C20.94 16.4839 24 11.0709 24 7.00292C24 -0.959077 14.352 -2.02508 12 3.26592C9.662 -1.99608 0 -1.00408 0 7.00292Z" fill="#2F3035"/></svg>
+              </button>
+              <a href="product.html" class="product-card__image-link">
+                <img src="images/product/hidro-1.png" alt="Гидроцикл BRP SeaDoo GTI 130hp SE">
+              </a>
+              <a href="product.html" class="product-card__title">Гидроцикл BRP SeaDoo GTI 130hp SE Black/Mango</a>
+              <div class="product-card__bottom">
+                <span class="product-card__price">1 049 500 ₽</span>
+                <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
+              </div>
+            </article>
+
+            <article class="product-card product-card--hidden" data-id="js-3" data-price="1323700">
+              <span class="product-card__badge product-card__badge--sale">SALE</span>
+              <span class="product-card__quick-view">посмотреть товар</span>
+              <button class="btn-favorite" type="button" aria-label="Добавить в избранное">
+                <svg width="24" height="22" viewBox="-1 -1 26 24" fill="none"><path d="M12 8.22892C12.234 7.10892 13.547 1.99992 17.382 1.99992C19.602 1.99992 22 3.55092 22 7.00292C22 10.9099 18.373 15.4729 12 19.6319C5.627 15.4729 2 10.9099 2 7.00292C2 3.51892 4.369 1.99792 6.577 1.99792C10.5 1.99792 11.722 7.12392 12 8.22892ZM0 7.00292C0 11.0709 3.06 16.4839 12 21.9999C20.94 16.4839 24 11.0709 24 7.00292C24 -0.959077 14.352 -2.02508 12 3.26592C9.662 -1.99608 0 -1.00408 0 7.00292Z" fill="#2F3035"/></svg>
+              </button>
+              <a href="product.html" class="product-card__image-link">
+                <img src="images/product/hidro-3.png" alt="Гидроцикл BRP SeaDoo GTR 230hp X">
+              </a>
+              <a href="product.html" class="product-card__title">Гидроцикл BRP SeaDoo GTR 230hp X California green</a>
+              <div class="product-card__bottom">
+                <span class="product-card__price">1 323 700 ₽</span>
+                <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
+              </div>
+            </article>
+
+            <article class="product-card product-card--hidden" data-id="js-5" data-price="1543000">
+              <span class="product-card__quick-view">посмотреть товар</span>
+              <button class="btn-favorite" type="button" aria-label="Добавить в избранное">
+                <svg width="24" height="22" viewBox="-1 -1 26 24" fill="none"><path d="M12 8.22892C12.234 7.10892 13.547 1.99992 17.382 1.99992C19.602 1.99992 22 3.55092 22 7.00292C22 10.9099 18.373 15.4729 12 19.6319C5.627 15.4729 2 10.9099 2 7.00292C2 3.51892 4.369 1.99792 6.577 1.99792C10.5 1.99792 11.722 7.12392 12 8.22892ZM0 7.00292C0 11.0709 3.06 16.4839 12 21.9999C20.94 16.4839 24 11.0709 24 7.00292C24 -0.959077 14.352 -2.02508 12 3.26592C9.662 -1.99608 0 -1.00408 0 7.00292Z" fill="#2F3035"/></svg>
+              </button>
+              <a href="product.html" class="product-card__image-link">
+                <img src="images/product/hidro-5.png" alt="Гидроцикл BRP SeaDoo GTX 300hp LTD">
+              </a>
+              <a href="product.html" class="product-card__title">Гидроцикл BRP SeaDoo GTX 300hp LTD Liquid Metal</a>
+              <div class="product-card__bottom">
+                <span class="product-card__price">1 543 000 ₽</span>
+                <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
+              </div>
+            </article>
+
+            <article class="product-card product-card--hidden" data-id="js-6" data-price="732345">
+              <span class="product-card__quick-view">посмотреть товар</span>
+              <button class="btn-favorite" type="button" aria-label="Добавить в избранное">
+                <svg width="24" height="22" viewBox="-1 -1 26 24" fill="none"><path d="M12 8.22892C12.234 7.10892 13.547 1.99992 17.382 1.99992C19.602 1.99992 22 3.55092 22 7.00292C22 10.9099 18.373 15.4729 12 19.6319C5.627 15.4729 2 10.9099 2 7.00292C2 3.51892 4.369 1.99792 6.577 1.99792C10.5 1.99792 11.722 7.12392 12 8.22892ZM0 7.00292C0 11.0709 3.06 16.4839 12 21.9999C20.94 16.4839 24 11.0709 24 7.00292C24 -0.959077 14.352 -2.02508 12 3.26592C9.662 -1.99608 0 -1.00408 0 7.00292Z" fill="#2F3035"/></svg>
+              </button>
+              <a href="product.html" class="product-card__image-link">
+                <img src="images/product/hidro-6.png" alt="Гидроцикл BRP SeaDoo Spark 60hp 2 up">
+              </a>
+              <a href="product.html" class="product-card__title">Гидроцикл BRP SeaDoo Spark 60hp 2 up</a>
+              <div class="product-card__bottom">
+                <span class="product-card__price">732 345 ₽</span>
+                <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <button class="btn btn--more" type="button">ПОКАЗАТЬ ЕЩЕ</button>
+      </div>
+    </section>
+
+    <section class="promo-banner">
+      <div class="container">
+        <div class="promo-banner__box">
+          <div class="promo-banner__images">
+            <img src="images/product/cat-quad.png" alt="Квадроцикл">
+            <img src="images/product/cat-allterrain.png" alt="Вездеход">
+          </div>
+          <div class="promo-banner__body">
+            <h2 class="promo-banner__title">
+              СКИДКИ<br>на все запчасти<br>до 70%
+            </h2>
+            <a href="catalog.html#cat=parts" class="promo-banner__btn">ПОСМОТРЕТЬ ВСЕ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="popular-products">
+      <div class="container">
+        <div class="popular-products__header">
+          <h2 class="popular-products__title">С этим товаром покупают</h2>
+          <ul class="popular-products__tabs">
+            <li class="popular-products__tab" data-tab="parts">запчасти</li>
+            <li class="popular-products__tab" data-tab="motors">моторы</li>
+            <li class="popular-products__tab" data-tab="tires">шины</li>
+            <li class="popular-products__tab popular-products__tab--active" data-tab="electronics">электроника</li>
+            <li class="popular-products__tab" data-tab="tools">инструменты</li>
+            <li class="popular-products__tab" data-tab="accessories">аксессуары</li>
+          </ul>
+        </div>
+
+        <div class="popular-products__carousel">
+          <button class="carousel-arrow carousel-arrow--prev" type="button" aria-label="Назад">
+            <svg viewBox="0 0 16 29" fill="none"><path d="M14.5 1.5L1.5 14.5L14.5 27.5" stroke="#C4C4C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="carousel-arrow carousel-arrow--next" type="button" aria-label="Вперед">
+            <svg viewBox="0 0 16 29" fill="none"><path d="M1.5 1.5L14.5 14.5L1.5 27.5" stroke="#C4C4C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div class="popular-products__grid">
+            <article class="product-card product-card--out-of-stock" data-id="acc-1" data-price="0">
+              <span class="product-card__badge product-card__badge--sale">SALE</span>
+              <span class="product-card__quick-view">посмотреть товар</span>
+              <button class="btn-favorite" type="button" aria-label="Добавить в избранное">
+                <svg width="24" height="22" viewBox="-1 -1 26 24" fill="none"><path d="M12 8.22892C12.234 7.10892 13.547 1.99992 17.382 1.99992C19.602 1.99992 22 3.55092 22 7.00292C22 10.9099 18.373 15.4729 12 19.6319C5.627 15.4729 2 10.9099 2 7.00292C2 3.51892 4.369 1.99792 6.577 1.99792C10.5 1.99792 11.722 7.12392 12 8.22892ZM0 7.00292C0 11.0709 3.06 16.4839 12 21.9999C20.94 16.4839 24 11.0709 24 7.00292C24 -0.959077 14.352 -2.02508 12 3.26592C9.662 -1.99608 0 -1.00408 0 7.00292Z" fill="#2F3035"/></svg>
+              </button>
+              <a href="product.html" class="product-card__image-link">
+                <img src="images/product/prod-audio.png" alt="BRP Audio-портативная система">
+              </a>
+              <a href="product.html" class="product-card__title">BRP Audio-портативная система</a>
+              <div class="product-card__bottom">
+                <span class="product-card__status">нет в наличии</span>
+                <button type="button" class="product-card__notify" data-notify-product="BRP Audio-портативная система">Сообщить о поступлении</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-id="acc-2" data-price="45800">
+              <span class="product-card__quick-view">посмотреть товар</span>
+              <button class="btn-favorite" type="button" aria-label="Добавить в избранное">
+                <svg width="24" height="22" viewBox="-1 -1 26 24" fill="none"><path d="M12 8.22892C12.234 7.10892 13.547 1.99992 17.382 1.99992C19.602 1.99992 22 3.55092 22 7.00292C22 10.9099 18.373 15.4729 12 19.6319C5.627 15.4729 2 10.9099 2 7.00292C2 3.51892 4.369 1.99792 6.577 1.99792C10.5 1.99792 11.722 7.12392 12 8.22892ZM0 7.00292C0 11.0709 3.06 16.4839 12 21.9999C20.94 16.4839 24 11.0709 24 7.00292C24 -0.959077 14.352 -2.02508 12 3.26592C9.662 -1.99608 0 -1.00408 0 7.00292Z" fill="#2F3035"/></svg>
+              </button>
+              <a href="product.html" class="product-card__image-link">
+                <img src="images/product/prod-garmin.png" alt="Garmin Echomap Plus 62cv">
+              </a>
+              <a href="product.html" class="product-card__title">Garmin Echomap Plus 62cv</a>
+              <div class="product-card__bottom">
+                <span class="product-card__price">45 800 ₽</span>
+                <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
+              </div>
+            </article>
+
+            <article class="product-card product-card--out-of-stock" data-id="acc-3" data-price="0">
+              <span class="product-card__badge product-card__badge--sale">SALE</span>
+              <span class="product-card__quick-view">посмотреть товар</span>
+              <button class="btn-favorite" type="button" aria-label="Добавить в избранное">
+                <svg width="24" height="22" viewBox="-1 -1 26 24" fill="none"><path d="M12 8.22892C12.234 7.10892 13.547 1.99992 17.382 1.99992C19.602 1.99992 22 3.55092 22 7.00292C22 10.9099 18.373 15.4729 12 19.6319C5.627 15.4729 2 10.9099 2 7.00292C2 3.51892 4.369 1.99792 6.577 1.99792C10.5 1.99792 11.722 7.12392 12 8.22892ZM0 7.00292C0 11.0709 3.06 16.4839 12 21.9999C20.94 16.4839 24 11.0709 24 7.00292C24 -0.959077 14.352 -2.02508 12 3.26592C9.662 -1.99608 0 -1.00408 0 7.00292Z" fill="#2F3035"/></svg>
+              </button>
+              <a href="product.html" class="product-card__image-link">
+                <img src="images/product/prod-key.png" alt="RF D.E.S.S.TM Key">
+              </a>
+              <a href="product.html" class="product-card__title">RF D.E.S.S.™ Key</a>
+              <div class="product-card__bottom">
+                <span class="product-card__status">нет в наличии</span>
+                <button type="button" class="product-card__notify" data-notify-product="RF D.E.S.S.™ Key">Сообщить о поступлении</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-id="acc-4" data-price="7000">
+              <span class="product-card__quick-view">посмотреть товар</span>
+              <button class="btn-favorite" type="button" aria-label="Добавить в избранное">
+                <svg width="24" height="22" viewBox="-1 -1 26 24" fill="none"><path d="M12 8.22892C12.234 7.10892 13.547 1.99992 17.382 1.99992C19.602 1.99992 22 3.55092 22 7.00292C22 10.9099 18.373 15.4729 12 19.6319C5.627 15.4729 2 10.9099 2 7.00292C2 3.51892 4.369 1.99792 6.577 1.99792C10.5 1.99792 11.722 7.12392 12 8.22892ZM0 7.00292C0 11.0709 3.06 16.4839 12 21.9999C20.94 16.4839 24 11.0709 24 7.00292C24 -0.959077 14.352 -2.02508 12 3.26592C9.662 -1.99608 0 -1.00408 0 7.00292Z" fill="#2F3035"/></svg>
+              </button>
+              <a href="product.html" class="product-card__image-link">
+                <img src="images/product/prod-suit.png" alt="Мужской костюм 3мм">
+              </a>
+              <a href="product.html" class="product-card__title">Мужской костюм 3мм</a>
+              <div class="product-card__bottom">
+                <span class="product-card__price">7 000 ₽</span>
+                <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__subscribe-col">
+          <h3 class="footer__title">Подпишитесь на нашу рассылку и узнавайте об акциях быстрее</h3>
+          <form class="subscribe-form" action="#" method="POST" novalidate>
+            <input class="subscribe-form__input" type="email" placeholder="Введите ваш e-mail" required>
+            <button class="subscribe-form__btn" type="submit">ОТПРАВИТЬ</button>
+          </form>
+        </div>
+
+        <div class="footer__cols">
+          <div class="footer__col">
+            <button class="footer__col-btn" type="button">
+              <span>Информация</span>
+              <span class="footer__col-arrow"></span>
+            </button>
+            <ul class="footer__list">
+              <li><a href="404.html" class="footer__link">О компании</a></li>
+              <li><a href="contacts.html" class="footer__link">Контакты</a></li>
+              <li><a href="404.html" class="footer__link">Акции</a></li>
+              <li><a href="404.html" class="footer__link">Магазины</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <button class="footer__col-btn" type="button">
+              <span>Интернет-магазин</span>
+              <span class="footer__col-arrow"></span>
+            </button>
+            <ul class="footer__list">
+              <li><a href="404.html" class="footer__link">Доставка и самовывоз</a></li>
+              <li><a href="404.html" class="footer__link">Оплата</a></li>
+              <li><a href="404.html" class="footer__link">Возврат-обмен</a></li>
+              <li><a href="404.html" class="footer__link">Новости</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__socials">
+          <a href="404.html" class="footer__social-link" aria-label="Instagram"><img src="images/icons/instagram.svg" alt="Instagram"></a>
+          <a href="404.html" class="footer__social-link" aria-label="ВКонтакте"><img src="images/icons/vk.svg" alt="VK"></a>
+          <a href="404.html" class="footer__social-link" aria-label="Facebook"><img src="images/icons/facebook.svg" alt="Facebook"></a>
+          <a href="404.html" class="footer__social-link" aria-label="YouTube"><img src="images/icons/youtube.svg" alt="YouTube"></a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <a href="404.html" class="footer__policy-link">Договор оферты</a>
+        <a href="404.html" class="footer__policy-link">Политика обработки персональных данных</a>
+        <span class="footer__copyright">© DRIVE MOTO, 2026. Все права защищены.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=2"></script>
+</body>
+</html>

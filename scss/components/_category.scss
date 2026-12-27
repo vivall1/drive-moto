@@ -1,0 +1,139 @@
+@use '../variables' as *;
+
+.categories {
+  margin: 79px 0 80px;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+}
+
+.category-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 129px;
+  padding: 20px 20px 12px;
+  overflow: hidden;
+  background-color: $color-white;
+  border: 1px solid $color-border;
+  border-radius: 3px;
+  transition: all 0.25s ease;
+
+  &:hover {
+    border-color: transparent;
+    box-shadow: 3px 3px 20px rgba(50, 50, 50, 0.15);
+    transform: translateY(-2px);
+
+    .category-card__title,
+    .category-card__link {
+      color: $color-accent;
+    }
+
+    .category-card__link svg {
+      transform: translateX(4px);
+    }
+
+    .category-card__image img {
+      transform: scale(1.05);
+    }
+
+    .category-card__image img[src*="cat-jetski"],
+    .category-card__image img[src*="cat-boat"],
+    .category-card__image img[src*="cat-allterrain"] {
+      transform: scaleX(-1) scale(1.05);
+    }
+  }
+
+  &__info {
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+  }
+
+  &__title {
+    font-family: $font-primary;
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 28px;
+    color: $color-primary;
+    transition: color 0.2s;
+  }
+
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 400;
+    color: $color-muted;
+    transition: color 0.2s;
+
+    svg {
+      width: 8px;
+      height: 12px;
+      transition: transform 0.2s;
+
+      path {
+        stroke: currentColor;
+      }
+    }
+  }
+
+  &__image {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 180px;
+    height: 100%;
+
+    img {
+      max-width: 100%;
+      max-height: 95px;
+      object-fit: contain;
+      transition: transform 0.3s ease;
+    }
+
+    img[src*="cat-jetski"],
+    img[src*="cat-boat"],
+    img[src*="cat-allterrain"] {
+      transform: scaleX(-1);
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .categories__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .categories {
+    margin: 40px 0;
+
+    &__grid {
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+  }
+
+  .category-card {
+    height: 110px;
+    padding: 15px;
+
+    &__title {
+      font-size: 18px;
+    }
+
+    &__image {
+      width: 130px;
+    }
+  }
+}

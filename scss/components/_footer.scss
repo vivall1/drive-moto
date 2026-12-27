@@ -1,0 +1,254 @@
+@use '../variables' as *;
+
+.footer {
+  flex-shrink: 0;
+  margin-top: 98px;
+  padding: 42px 0 20px;
+  background-color: $color-bg-base;
+
+  &__content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-bottom: 0;
+  }
+
+  &__subscribe-col {
+    width: 295px;
+    flex-shrink: 0;
+  }
+
+  &__title {
+    max-width: 230px;
+    margin-bottom: 0;
+    font-family: $font-primary;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 17px;
+    color: $color-primary;
+  }
+
+  &__cols {
+    display: flex;
+    gap: 100px;
+    margin-left: 159px;
+  }
+
+  &__col {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__col-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0;
+    margin-bottom: 10px;
+    background: transparent;
+    border: none;
+    font-family: $font-primary;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 17px;
+    color: $color-primary;
+    text-align: left;
+    cursor: default;
+  }
+
+  &__col-arrow {
+    display: none;
+    width: 10px;
+    height: 10px;
+    border-right: 1.8px solid $color-muted;
+    border-bottom: 1.8px solid $color-muted;
+    transform: rotate(45deg);
+    transition: transform 0.2s ease;
+    flex-shrink: 0;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    list-style: none;
+  }
+
+  &__link {
+    font-family: $font-primary;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 17px;
+    color: $color-primary;
+    transition: color 0.2s;
+
+    &:hover {
+      color: $color-accent;
+    }
+  }
+
+  &__socials {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-left: auto;
+    margin-right: 77px;
+    margin-top: 38px;
+  }
+
+  &__social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s, opacity 0.2s;
+
+    img,
+    svg {
+      width: 30px;
+      height: 30px;
+    }
+
+    &:hover {
+      transform: translateY(-2px);
+      opacity: 0.8;
+    }
+  }
+
+  &__bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px 81px;
+    margin-left: 454px;
+    margin-top: 40px;
+  }
+
+  &__policy-link,
+  &__copyright {
+    font-family: $font-primary;
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 12px;
+    color: $color-text-footer;
+  }
+
+  &__policy-link:hover {
+    text-decoration: underline;
+  }
+}
+
+@media (max-width: 1200px) {
+  .footer {
+    &__cols {
+      margin-left: 48px;
+      gap: 48px;
+    }
+
+    &__socials {
+      margin-right: 0;
+    }
+
+    &__bottom {
+      margin-left: 0;
+      justify-content: center;
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .footer {
+    margin-top: 50px;
+    padding: 32px 0 24px;
+
+    &__content {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 28px;
+    }
+
+    &__subscribe-col {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    &__cols {
+      margin-left: 0;
+      gap: 40px;
+    }
+
+    &__socials {
+      margin-left: 0;
+      margin-right: 0;
+      margin-top: 0;
+      align-self: center;
+    }
+
+    &__bottom {
+      margin-left: 0;
+      margin-top: 24px;
+      justify-content: center;
+    }
+  }
+}
+
+@media (max-width: 640px) {
+  .footer {
+    &__title {
+      text-align: center;
+      max-width: 240px;
+      margin: 0 auto 12px;
+    }
+
+    &__cols {
+      flex-direction: column;
+      gap: 0;
+      border-top: 2px solid #F9F9FC;
+    }
+
+    &__col {
+      border-bottom: 2px solid #F9F9FC;
+    }
+
+    &__col-btn {
+      padding: 15px 4px;
+      margin-bottom: 0;
+      font-weight: 500;
+      color: #7F7F7F;
+      cursor: pointer;
+    }
+
+    &__col-arrow {
+      display: inline-block;
+    }
+
+    &__list {
+      display: none;
+      padding: 0 4px 16px;
+    }
+
+    &__col--open {
+      .footer__col-arrow {
+        transform: rotate(-135deg);
+      }
+
+      .footer__list {
+        display: flex;
+      }
+    }
+
+    &__socials {
+      align-self: center;
+      gap: 28px;
+      padding: 8px 0;
+    }
+
+    &__bottom {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+      margin-top: 16px;
+    }
+  }
+}
