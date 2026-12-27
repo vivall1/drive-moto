@@ -27,12 +27,29 @@
 ├── product.html
 ├── contacts.html
 ├── 404.html
-├── css/        # Скомпилированные стили
-├── scss/       # Исходные файлы SCSS
-├── js/         # Клиентская логика
-├── images/     # Изображения и иконки
-└── fonts/      # Шрифты
+├── css/         # Скомпилированные стили
+├── scss/        # Исходные файлы SCSS
+├── js/          # Клиентская логика
+├── images/      # Изображения и иконки
+├── fonts/       # Шрифты
+└── references/  # Референсные макеты из Figma (Desktop и Mobile)
 ```
+
+## Референсы (макеты Figma)
+
+Исходный макет: [gidrotsikly (Copy)](https://www.figma.com/design/MQfc2U1NQvTGRitUMwpuRL/gidrotsikly----Copy-?node-id=0-1)
+
+### Desktop (1920 px)
+
+| Главная | Каталог | Карточка товара |
+| :---: | :---: | :---: |
+| ![Desktop Главная](references/desktop-home-1920x3064.png) | ![Desktop Каталог](references/desktop-catalog-1920x2554.png) | ![Desktop Карточка товара](references/desktop-product-1920x2494.png) |
+
+### Mobile (320 px)
+
+| Главная | Каталог | Карточка товара | Мобильное меню |
+| :---: | :---: | :---: | :---: |
+| ![Mobile Главная](references/mobile-home-320x4100.png) | ![Mobile Каталог](references/mobile-catalog-320x3024.png) | ![Mobile Карточка товара](references/mobile-product-320x3816.png) | ![Mobile Меню](references/mobile-menu-320x1170.png) |
 
 ## Запуск локально
 
