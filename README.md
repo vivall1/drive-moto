@@ -37,7 +37,7 @@
 
 ## Референсы (макеты Figma)
 
-Исходный макет: [gidrotsikly (Copy)](https://www.figma.com/design/MQfc2U1NQvTGRitUMwpuRL/gidrotsikly----Copy-?node-id=0-1)
+Исходный макет: [gidrotsikly (Copy)](https://www.figma.com/design/neXADcKd2wGiqBefwNazWV/gidrotsikly----Copy-?node-id=0-1&t=jLjfAkuDhfwg7x60-1)
 
 ### Desktop (1920 px)
 
