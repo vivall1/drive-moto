@@ -211,9 +211,10 @@
     }
 
     &__subscribe-col {
-      width: auto;
+      width: calc(100% + 30px);
+      max-width: none;
       margin: 0 -15px;
-      padding: 20px 10px 40px;
+      padding: 20px 15px 40px;
       background-color: #F9F9FC;
     }
 
@@ -293,4 +294,5 @@
   .page-home .footer__bottom { margin-top: 42px; margin-bottom: 12px; }
   .page-home .footer__policy-link + .footer__policy-link { margin-left: 33px; }
   .page-home .footer__social-link img[src*="vk"] { scale: 1.5; }
+  .page-home .footer__list { gap: 5px; }
 }

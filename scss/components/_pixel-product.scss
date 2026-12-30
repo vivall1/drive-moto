@@ -1,0 +1,23 @@
+@use '../variables' as *;
+
+/* Pixel perfect: карточка товара (product.html), изолировано под body.page-product */
+@media (min-width: 1200px) {
+  body.page-product {
+    .product-detail__badge {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 94px;
+      height: 44px;
+      top: 0;
+      left: 0;
+      font-size: 15px;
+    }
+  }
+}
+
+body.page-product {
+  .footer__social-link img[src*="vk"] {
+    scale: 1.5;
+  }
+}

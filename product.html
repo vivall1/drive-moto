@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=21">
+  <link rel="stylesheet" href="css/style.css?v=38">
 </head>
 <body class="page-product">
   <header class="header">
@@ -85,8 +85,8 @@
     <ul class="mobile-menu__list">
       <li class="mobile-menu__item"><a href="404.html" class="mobile-menu__link"><img src="images/icons/user.svg" alt=""><span>Войти</span></a></li>
       <li class="mobile-menu__item"><a href="404.html" class="mobile-menu__link"><img src="images/icons/user.svg" alt=""><span>Регистрация</span></a></li>
-      <li class="mobile-menu__item"><button class="mobile-menu__link" type="button" data-open-favorites style="width:100%;border:none;background:none;cursor:pointer;text-align:left;"><img src="images/icons/heart.svg" alt=""><span>Избранное</span></button></li>
-      <li class="mobile-menu__item"><button class="mobile-menu__link" type="button" data-open-cart style="width:100%;border:none;background:none;cursor:pointer;text-align:left;"><img src="images/icons/cart.svg" alt=""><span>Корзина</span></button></li>
+      <li class="mobile-menu__item"><button class="mobile-menu__link mobile-menu__link--button" type="button" data-open-favorites><img src="images/icons/heart.svg" alt=""><span>Избранное</span></button></li>
+      <li class="mobile-menu__item"><button class="mobile-menu__link mobile-menu__link--button" type="button" data-open-cart><img src="images/icons/cart.svg" alt=""><span>Корзина</span></button></li>
       <li class="mobile-menu__item"><a href="404.html" class="mobile-menu__link"><img src="images/icons/store.svg" alt=""><span>Магазины</span></a></li>
       <li class="mobile-menu__item"><a href="404.html" class="mobile-menu__link"><img src="images/icons/promo.svg" alt=""><span>Акции</span></a></li>
       <li class="mobile-menu__item"><a href="404.html" class="mobile-menu__link"><img src="images/icons/delivery.svg" alt=""><span>Доставка и оплата</span></a></li>
@@ -270,6 +270,7 @@
         <div class="product-tabs__panel" data-panel="warranty">
           <p class="product-tabs__text">Официальная гарантия производителя 24 месяца при условии прохождения регламентного обслуживания у официального дилера.</p>
         </div>
+  <h2 class="visually-hidden">Информация о товаре и самовывоз</h2>
       </section>
 
       <section class="popular-products">
@@ -308,6 +309,7 @@
                 <span class="product-card__status">нет в наличии</span>
                 <button type="button" class="product-card__notify" data-notify-product="BRP Audio-портативная система">Сообщить о поступлении</button>
               </div>
+              <h3 class="visually-hidden">BRP Audio-портативная система</h3>
             </article>
 
             <article class="product-card" data-id="acc-2" data-price="45800">
@@ -323,6 +325,7 @@
                 <span class="product-card__price">45 800 ₽</span>
                 <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
               </div>
+              <h3 class="visually-hidden">Garmin Echomap Plus 62cv</h3>
             </article>
 
             <article class="product-card product-card--out-of-stock" data-id="acc-3" data-price="0">
@@ -339,6 +342,7 @@
                 <span class="product-card__status">нет в наличии</span>
                 <button type="button" class="product-card__notify" data-notify-product="RF D.E.S.S.™ Key">Сообщить о поступлении</button>
               </div>
+              <h3 class="visually-hidden">RF D.E.S.S.™ Key</h3>
             </article>
 
             <article class="product-card" data-id="acc-4" data-price="7000">
@@ -354,6 +358,7 @@
                 <span class="product-card__price">7 000 ₽</span>
                 <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
               </div>
+              <h3 class="visually-hidden">Мужской костюм 3мм</h3>
             </article>
           </div>
         </div>
@@ -373,7 +378,7 @@
     <div class="container">
       <div class="footer__content">
         <div class="footer__subscribe-col">
-          <h3 class="footer__title">Подпишитесь на нашу рассылку и узнавайте об акциях быстрее</h3>
+          <h3 class="footer__title">Подпишитесь на нашу рассылку и узнавайте о акциях быстрее</h3>
           <form class="subscribe-form" action="#" method="POST" novalidate>
             <input class="subscribe-form__input" type="email" placeholder="Введите ваш e-mail" required>
             <button class="subscribe-form__btn" type="submit">ОТПРАВИТЬ</button>
@@ -419,7 +424,6 @@
       <div class="footer__bottom">
         <a href="404.html" class="footer__policy-link">Договор оферты</a>
         <a href="404.html" class="footer__policy-link">Политика обработки персональных данных</a>
-        <span class="footer__copyright">© DRIVE MOTO, 2026. Все права защищены.</span>
       </div>
     </div>
   </footer>

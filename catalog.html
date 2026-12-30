@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=21">
+  <link rel="stylesheet" href="css/style.css?v=38">
 </head>
 <body class="page-catalog">
   <header class="header">
@@ -85,8 +85,8 @@
     <ul class="mobile-menu__list">
       <li class="mobile-menu__item"><a href="404.html" class="mobile-menu__link"><img src="images/icons/user.svg" alt=""><span>Войти</span></a></li>
       <li class="mobile-menu__item"><a href="404.html" class="mobile-menu__link"><img src="images/icons/user.svg" alt=""><span>Регистрация</span></a></li>
-      <li class="mobile-menu__item"><button class="mobile-menu__link" type="button" data-open-favorites style="width:100%;border:none;background:none;cursor:pointer;text-align:left;"><img src="images/icons/heart.svg" alt=""><span>Избранное</span></button></li>
-      <li class="mobile-menu__item"><button class="mobile-menu__link" type="button" data-open-cart style="width:100%;border:none;background:none;cursor:pointer;text-align:left;"><img src="images/icons/cart.svg" alt=""><span>Корзина</span></button></li>
+      <li class="mobile-menu__item"><button class="mobile-menu__link mobile-menu__link--button" type="button" data-open-favorites><img src="images/icons/heart.svg" alt=""><span>Избранное</span></button></li>
+      <li class="mobile-menu__item"><button class="mobile-menu__link mobile-menu__link--button" type="button" data-open-cart><img src="images/icons/cart.svg" alt=""><span>Корзина</span></button></li>
       <li class="mobile-menu__item"><a href="404.html" class="mobile-menu__link"><img src="images/icons/store.svg" alt=""><span>Магазины</span></a></li>
       <li class="mobile-menu__item"><a href="404.html" class="mobile-menu__link"><img src="images/icons/promo.svg" alt=""><span>Акции</span></a></li>
       <li class="mobile-menu__item"><a href="404.html" class="mobile-menu__link"><img src="images/icons/delivery.svg" alt=""><span>Доставка и оплата</span></a></li>
@@ -116,10 +116,10 @@
 
       <div class="catalog-toolbar">
         <div class="catalog-tags">
-          <button class="catalog-tags__btn" type="button" data-tag="all">Все модели</button>
-          <button class="catalog-tags__btn" type="button" data-tag="from500k">от 500 000</button>
+          <button class="catalog-tags__btn" type="button" data-tag="all">Полноприводные</button>
+          <button class="catalog-tags__btn" type="button" data-tag="from500k">от 5000</button>
           <button class="catalog-tags__btn" type="button" data-tag="BRP">BRP</button>
-          <button class="catalog-tags__btn" type="button" data-tag="sale">SALE</button>
+          <button class="catalog-tags__btn" type="button" data-tag="more">еще</button>
         </div>
 
         <div class="catalog-controls">
@@ -131,10 +131,10 @@
 
           <div class="catalog-view">
             <button class="catalog-view__btn catalog-view__btn--active" type="button" data-view="grid" aria-label="Сетка">
-              <svg width="23" height="21" viewBox="0 0 23 21" fill="none"><rect x="1" y="1" width="9" height="8" stroke="currentColor" stroke-width="2"/><rect x="13" y="1" width="9" height="8" stroke="currentColor" stroke-width="2"/><rect x="1" y="12" width="9" height="8" stroke="currentColor" stroke-width="2"/><rect x="13" y="12" width="9" height="8" stroke="currentColor" stroke-width="2"/></svg>
+              <svg width="23" height="21" viewBox="0 0 23 21" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="1" y="1" width="21" height="19" stroke="currentColor" stroke-width="2"/><rect x="6" y="5" width="4" height="4" fill="currentColor"/><rect x="13" y="5" width="4" height="4" fill="currentColor"/><rect x="6" y="12" width="4" height="4" fill="currentColor"/><rect x="13" y="12" width="4" height="4" fill="currentColor"/></svg>
             </button>
             <button class="catalog-view__btn" type="button" data-view="list" aria-label="Список">
-              <svg width="25" height="19" viewBox="0 0 25 19" fill="none"><rect width="25" height="3" rx="1.5" fill="currentColor"/><rect y="8" width="25" height="3" rx="1.5" fill="currentColor"/><rect y="16" width="25" height="3" rx="1.5" fill="currentColor"/></svg>
+              <svg width="25" height="19" viewBox="0 0 25 19" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="3" height="3" rx="1.5" fill="currentColor"/><rect x="6" y="0" width="19" height="3" rx="1.5" fill="currentColor"/><rect x="0" y="8" width="3" height="3" rx="1.5" fill="currentColor"/><rect x="6" y="8" width="19" height="3" rx="1.5" fill="currentColor"/><rect x="0" y="16" width="3" height="3" rx="1.5" fill="currentColor"/><rect x="6" y="16" width="19" height="3" rx="1.5" fill="currentColor"/></svg>
             </button>
           </div>
         </div>
@@ -187,12 +187,12 @@
                     <div class="filter-range__track">
                       <div class="filter-range__fill"></div>
                     </div>
-                    <input class="filter-range__input filter-range__input--min" type="range" min="0" max="2000000" step="10000" value="500000" aria-label="Минимальная цена">
-                    <input class="filter-range__input filter-range__input--max" type="range" min="0" max="2000000" step="10000" value="1600000" aria-label="Максимальная цена">
+                    <input class="filter-range__input filter-range__input--min" type="range" min="0" max="2000000" step="10000" value="100000" aria-label="Минимальная цена">
+                    <input class="filter-range__input filter-range__input--max" type="range" min="0" max="2000000" step="10000" value="500000" aria-label="Максимальная цена">
                   </div>
                   <div class="filter-range__labels">
-                    <span>от <u class="filter-range__min-val">500 000</u></span>
-                    <span>до <u class="filter-range__max-val">1 600 000</u></span>
+                    <span>от <u class="filter-range__min-val">100 000</u></span>
+                    <span>до <u class="filter-range__max-val">500 000</u></span>
                   </div>
                 </div>
               </div>
@@ -309,6 +309,7 @@
                 <span class="product-card__price">1 049 500 ₽</span>
                 <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
               </div>
+              <h2 class="visually-hidden">Гидроцикл BRP SeaDoo GTI 130hp SE Black\Mango</h2>
             </article>
 
             <article class="product-card" data-id="js-2" data-popular="2" data-price="1100475" data-in-stock="true" data-promo="sale" data-power="154" data-brand="BRP" data-country="Германия">
@@ -325,6 +326,7 @@
                 <span class="product-card__price">1 100 475 ₽</span>
                 <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
               </div>
+              <h2 class="visually-hidden">Гидроцикл BRP SeaDoo GTI 155hp SE Long Blue Metallic</h2>
             </article>
 
             <article class="product-card" data-id="js-3" data-popular="3" data-price="1323700" data-in-stock="true" data-promo="new" data-power="230" data-brand="BRP" data-country="Россия">
@@ -340,6 +342,7 @@
                 <span class="product-card__price">1 323 700 ₽</span>
                 <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
               </div>
+              <h2 class="visually-hidden">Гидроцикл BRP SeaDoo GTR 230hp X California green</h2>
             </article>
 
             <article class="product-card product-card--out-of-stock" data-id="js-4" data-popular="4" data-price="1290000" data-in-stock="false" data-promo="sale" data-power="230" data-brand="BRP" data-country="США">
@@ -356,6 +359,7 @@
                 <span class="product-card__status">нет в наличии</span>
                 <button type="button" class="product-card__notify" data-notify-product="Гидроцикл BRP SeaDoo GTR 230hp STD Black / Gulfstream">Сообщить о поступлении</button>
               </div>
+              <h2 class="visually-hidden">Гидроцикл BRP SeaDoo GTR 230hp STD Black / Gulfstream</h2>
             </article>
 
             <article class="product-card" data-id="js-5" data-popular="5" data-price="1543000" data-in-stock="true" data-promo="hit" data-power="300" data-brand="BRP" data-country="Германия">
@@ -371,6 +375,7 @@
                 <span class="product-card__price">1 543 000 ₽</span>
                 <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
               </div>
+              <h2 class="visually-hidden">Гидроцикл BRP SeaDoo GTX 300hp LTD Liquid Metal</h2>
             </article>
 
             <article class="product-card" data-id="js-6" data-popular="6" data-price="732345" data-in-stock="true" data-promo="dealer" data-power="90" data-brand="Spark 2" data-country="Россия">
@@ -386,6 +391,7 @@
                 <span class="product-card__price">732 345 ₽</span>
                 <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
               </div>
+              <h2 class="visually-hidden">Гидроцикл BRP SeaDoo Spark 60hp 2 up</h2>
             </article>
 
             <article class="product-card" data-id="js-7" data-popular="7" data-price="857666" data-in-stock="true" data-promo="none" data-power="90" data-brand="Spark 2" data-country="Россия">
@@ -401,6 +407,7 @@
                 <span class="product-card__price">857 666 ₽</span>
                 <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
               </div>
+              <h2 class="visually-hidden">Гидроцикл BRP SeaDoo Spark GTS 90hp Rental</h2>
             </article>
 
             <article class="product-card" data-id="js-8" data-popular="8" data-price="1229711" data-in-stock="true" data-promo="sale" data-power="230" data-brand="BRP" data-country="Германия">
@@ -417,6 +424,7 @@
                 <span class="product-card__price">1 229 711 ₽</span>
                 <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
               </div>
+              <h2 class="visually-hidden">Гидроцикл BRP SeaDoo WAKE 230hp PRO Teal blue</h2>
             </article>
 
             <article class="product-card" data-id="js-9" data-popular="9" data-price="587440" data-in-stock="true" data-promo="new" data-power="90" data-brand="Spark 2" data-country="Китай">
@@ -432,6 +440,7 @@
                 <span class="product-card__price">587 440 ₽</span>
                 <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
               </div>
+              <h2 class="visually-hidden">Гидроцикл Spark 2-UP 900 Ho Ace Chili Pepper</h2>
             </article>
 
             <article class="product-card" data-id="js-10" data-popular="10" data-price="587440" data-in-stock="true" data-promo="dealer" data-power="90" data-brand="Spark 2" data-country="США">
@@ -447,6 +456,7 @@
                 <span class="product-card__price">587 440 ₽</span>
                 <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
               </div>
+              <h2 class="visually-hidden">Гидроцикл Spark 2-UP 900 Ho Ace Pineapple</h2>
             </article>
 
             <article class="product-card product-card--out-of-stock" data-id="js-11" data-popular="11" data-price="610000" data-in-stock="false" data-promo="sale" data-power="90" data-brand="Spark 2" data-country="Россия">
@@ -463,6 +473,7 @@
                 <span class="product-card__status">нет в наличии</span>
                 <button type="button" class="product-card__notify" data-notify-product="Гидроцикл BRP Sea-doo Spark 2-UP 900 Ace Vanilla">Сообщить о поступлении</button>
               </div>
+              <h2 class="visually-hidden">Гидроцикл BRP Sea-doo Spark 2-UP 900 Ace Vanilla</h2>
             </article>
 
             <article class="product-card product-card--out-of-stock" data-id="js-12" data-popular="12" data-price="640000" data-in-stock="false" data-promo="none" data-power="130" data-brand="Spark 3" data-country="США">
@@ -478,6 +489,7 @@
                 <span class="product-card__status">нет в наличии</span>
                 <button type="button" class="product-card__notify" data-notify-product="Гидроцикл Spark 3-UP 900 HO Ace IBR Blueberry">Сообщить о поступлении</button>
               </div>
+              <h2 class="visually-hidden">Гидроцикл Spark 3-UP 900 HO Ace IBR Blueberry</h2>
             </article>
           </div>
 
@@ -530,6 +542,7 @@
                 <span class="product-card__status">нет в наличии</span>
                 <button type="button" class="product-card__notify" data-notify-product="BRP Audio-портативная система">Сообщить о поступлении</button>
               </div>
+              <h2 class="visually-hidden">BRP Audio-портативная система</h2>
             </article>
 
             <article class="product-card" data-id="acc-2" data-price="45800">
@@ -545,6 +558,7 @@
                 <span class="product-card__price">45 800 ₽</span>
                 <button class="btn btn--cart" type="button" aria-label="Купить"><img src="images/icons/cart.svg" alt=""></button>
               </div>
+              <h2 class="visually-hidden">Garmin Echomap Plus 62cv</h2>
             </article>
 
             <article class="product-card product-card--out-of-stock" data-id="acc-3" data-price="0">
@@ -561,6 +575,7 @@
                 <span class="product-card__status">нет в наличии</span>
                 <button type="button" class="product-card__notify" data-notify-product="RF D.E.S.S.™ Key">Сообщить о поступлении</button>
               </div>
+              <h2 class="visually-hidden">RF D.E.S.S.™ Key</h2>
             </article>
           </div>
         </div>
@@ -580,7 +595,7 @@
     <div class="container">
       <div class="footer__content">
         <div class="footer__subscribe-col">
-          <h3 class="footer__title">Подпишитесь на нашу рассылку и узнавайте об акциях быстрее</h3>
+          <h3 class="footer__title">Подпишитесь на нашу рассылку <br class="footer__break">и узнавайте о акция быстрее</h3>
           <form class="subscribe-form" action="#" method="POST" novalidate>
             <input class="subscribe-form__input" type="email" placeholder="Введите ваш e-mail" required>
             <button class="subscribe-form__btn" type="submit">ОТПРАВИТЬ</button>
@@ -626,7 +641,6 @@
       <div class="footer__bottom">
         <a href="404.html" class="footer__policy-link">Договор оферты</a>
         <a href="404.html" class="footer__policy-link">Политика обработки персональных данных</a>
-        <span class="footer__copyright">© DRIVE MOTO, 2026. Все права защищены.</span>
       </div>
     </div>
   </footer>

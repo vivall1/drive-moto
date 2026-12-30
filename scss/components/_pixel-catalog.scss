@@ -1,0 +1,253 @@
+@use '../variables' as *;
+
+/* Pixel perfect: каталог (catalog.html).
+   Полностью изолирован под body.page-catalog — главная страница (body.page-home) не затрагивается. */
+body.page-catalog {
+  /* Верхние теги-фильтры над каталогом */
+  .catalog-toolbar {
+    margin-bottom: 50px;
+  }
+
+  .catalog-tags {
+    gap: 8px;
+  }
+
+  .catalog-tags__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 25px;
+    padding: 0 22px;
+    background: #F0F0F4;
+    border-radius: 3px;
+    line-height: 25px;
+  }
+
+  .catalog-tags__btn[data-tag="from500k"] {
+    min-width: 96px;
+  }
+
+  .catalog-tags__btn[data-tag="BRP"] {
+    min-width: 88px;
+    padding: 0 26px;
+  }
+
+  .catalog-tags__btn[data-tag="more"] {
+    min-width: 72px;
+    background: #F0F0F4;
+    color: rgba($color-primary, 0.75);
+    padding: 0 22px;
+
+    &:hover {
+      color: $color-primary;
+    }
+  }
+
+  /* Вкладки «ПАРАМЕТРЫ» / «ПО МАРКЕ» */
+  .catalog-aside__tabs {
+    margin-bottom: 40px;
+  }
+
+  .catalog-aside__tab {
+    padding-bottom: 7px;
+    letter-spacing: 0.09em;
+  }
+
+  /* Сайдбар фильтров — точные интервалы по макету 1920x2554 */
+  .catalog-filter {
+    margin-top: 0;
+    padding-left: 0;
+  }
+
+  .filter-group {
+    margin-bottom: 40px;
+  }
+
+  .filter-group__header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+
+  .filter-group__arrow {
+    order: -1;
+    flex-shrink: 0;
+    margin-top: 3px;
+  }
+
+  .filter-group--collapsed .filter-group__arrow {
+    margin-top: -3px;
+  }
+
+  /* Квадратные чекбоксы в «Новинки» (как в макете) */
+  .filter-group input[type="radio"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    border: 1px solid #C4C4C4;
+    border-radius: 2px;
+    background: #FFFFFF;
+
+    &:checked {
+      background: $color-accent;
+      border-color: $color-accent;
+    }
+  }
+
+  /* Ползунок цены */
+  .filter-range__slider {
+    margin: 22px 0 20px;
+  }
+
+  .filter-range__labels span {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  /* Строки Мощность / Мощность двигателя / Макс. скорость: шаг ~60px, текст с отступом слева, без переноса */
+  .filter-group--inline {
+    padding-left: 20px;
+    padding-right: 4px;
+    padding-bottom: 14px;
+    margin-bottom: 26px;
+    gap: 8px;
+  }
+
+  .filter-group__label {
+    white-space: nowrap;
+    font-size: 15px;
+  }
+
+  /* Более контрастный и чуть более жирный текст у чекбоксов и стран */
+  .filter-checkbox {
+    color: #000000;
+    font-weight: 500;
+  }
+
+  /* Теги «Акции» (SALE / NEW / HIT / ДИЛЕР): строго в одну строку */
+  .filter-promo-tags {
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+
+  .filter-promo-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1 1 auto;
+    height: 25px;
+    min-width: 0;
+    padding: 0 9px;
+    border-width: 0;
+    line-height: 25px;
+    white-space: nowrap;
+    border-radius: 2px;
+  }
+
+  .filter-promo-tag--selected {
+    box-shadow: inset 0 0 0 2px $color-accent;
+  }
+}
+
+@media (min-width: 1200px) {
+  body.page-catalog {
+    /* Синяя полоска под «Гидроциклы» чуть ниже */
+    .menu-categories__item--active::after {
+      bottom: -3px;
+    }
+
+    /* Карточки товаров в каталоге (высота 403px, сердце 15px от верха, цена строго по центру без сдвига влево) */
+    .catalog-grid .product-card {
+      min-height: 403px;
+
+      .btn-favorite {
+        top: 15px;
+        right: 19px;
+      }
+
+      .product-card__title {
+        font-size: 18px;
+        line-height: 21px;
+        max-width: 220px;
+        margin-top: 18px;
+      }
+
+      &:not(.product-card--out-of-stock) .product-card__bottom {
+        padding-right: 0;
+      }
+
+      .product-card__price {
+        font-family: $font-heading;
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 36px;
+        letter-spacing: 0;
+      }
+    }
+
+    /* Пагинация чуть правее */
+    .pagination__list {
+      padding-left: 16px;
+    }
+
+    /* Футер — идентичный главной странице */
+    .footer__list {
+      gap: 7px;
+    }
+
+    .footer__social-link img[src*="instagram"] {
+      scale: 1.1;
+      translate: 1px 0px;
+    }
+
+    .footer__social-link img[src*="vk"] {
+      scale: 1.5;
+      translate: 2px 1px;
+    }
+
+    .footer__bottom {
+      margin-top: 42px;
+      margin-bottom: 12px;
+    }
+
+    .footer__policy-link {
+      translate: 0px 3px;
+    }
+
+    .footer__policy-link + .footer__policy-link {
+      margin-left: 33px;
+    }
+  }
+}
+
+/* Выравнивание по макету desktop-catalog 1920x2554 */
+@media (min-width: 1200px) {
+  body.page-catalog {
+    .catalog-toolbar {
+      position: relative;
+      top: -4px;
+      margin-bottom: 42px;
+    }
+
+    .catalog-grid .product-card__title {
+      max-width: 232px;
+    }
+
+    .pagination {
+      margin-bottom: 0;
+    }
+
+    .footer {
+      margin-top: 99px;
+    }
+
+    .footer__bottom {
+      margin-top: 32px;
+      margin-bottom: 6px;
+    }
+  }
+}
