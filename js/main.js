@@ -3,10 +3,12 @@ const STORAGE_FAV_KEY = 'drive_moto_fav_v1';
 
 let toastTimer = null;
 
+// форматирование цены с пробелами
 function formatPrice(val) {
   return Number(val || 0).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
 }
 
+// экранирование строк перед вставкой в html
 function escapeHtml(str) {
   return String(str)
     .replace(/&/g, '&amp;')
@@ -15,6 +17,7 @@ function escapeHtml(str) {
     .replace(/"/g, '&quot;');
 }
 
+// работа с localstorage
 function readStorage(key, fallback) {
   try {
     const raw = localStorage.getItem(key);
@@ -28,10 +31,11 @@ function writeStorage(key, value) {
   try {
     localStorage.setItem(key, JSON.stringify(value));
   } catch {
-    // ignore quota/privacy errors
+    // если хранилище недоступно, просто пропускаем
   }
 }
 
+// всплывающее уведомление снизу
 function showToast(message) {
   let el = document.querySelector('.toast');
   if (!el) {
@@ -49,6 +53,7 @@ function showToast(message) {
   }, 2600);
 }
 
+// собираем данные товара из карточки
 function extractProductFromCard(el) {
   const card = el.closest('.product-card');
   if (card) {
@@ -69,6 +74,7 @@ function extractProductFromCard(el) {
   };
 }
 
+// запуск всех модулей после загрузки страницы
 document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initFooterAccordion();
@@ -84,6 +90,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initNotifyModal();
 });
 
+// открытие и закрытие бургер меню
 function initMobileMenu() {
   const burgerBtn = document.querySelector('.header__burger');
   const mobileMenu = document.querySelector('.mobile-menu');
@@ -113,6 +120,7 @@ function initMobileMenu() {
   });
 }
 
+// аккордеон в футере на мобилке
 function initFooterAccordion() {
   document.querySelectorAll('.footer__col-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -122,6 +130,7 @@ function initFooterAccordion() {
   });
 }
 
+// слайдер на главной (кнопки, точки, автопрокрутка)
 function initHeroSlider() {
   const slides = document.querySelectorAll('.hero-slider__slide');
   const dots = document.querySelectorAll('.hero-slider__dot');
@@ -186,6 +195,7 @@ function initHeroSlider() {
   restartAutoplay();
 }
 
+// переключение табов поиска
 function initSearchTabs() {
   const searchTabs = document.querySelectorAll('.search-block__tab');
   const searchInput = document.querySelector('.search-block__input');
@@ -208,6 +218,7 @@ function initSearchTabs() {
   });
 }
 
+// переключение табов и каруселей товаров
 function initProductTabs() {
   document.querySelectorAll('.popular-products').forEach((section) => {
     const tabs = section.querySelectorAll('.popular-products__tab');
@@ -247,6 +258,7 @@ function initProductTabs() {
   });
 }
 
+// создание и управление модалками
 function ensureModal(id, title) {
   let modal = document.getElementById(id);
   if (modal) return modal;
@@ -292,6 +304,7 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
+// корзина и избранное в localstorage
 function initStoreState() {
   let cart = readStorage(STORAGE_CART_KEY, []);
   let favs = readStorage(STORAGE_FAV_KEY, []);
@@ -510,6 +523,7 @@ function initStoreState() {
   syncFavoriteButtons();
 }
 
+// кнопка показать еще
 function initShowMoreButtons() {
   document.querySelectorAll('.btn--more').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -562,6 +576,7 @@ function initShowMoreButtons() {
   });
 }
 
+// подписка на рассылку в футере
 function initSubscribeForm() {
   document.querySelectorAll('.subscribe-form').forEach((form) => {
     form.addEventListener('submit', (e) => {
@@ -580,6 +595,7 @@ function initSubscribeForm() {
   });
 }
 
+// форма обратной связи на контактах
 function initContactsForm() {
   document.querySelectorAll('.contacts-form').forEach((form) => {
     form.addEventListener('submit', (e) => {
@@ -590,6 +606,7 @@ function initContactsForm() {
   });
 }
 
+// модалка сообщить о поступлении
 function initNotifyModal() {
   document.addEventListener('click', (e) => {
     const btn = e.target.closest('[data-notify-product]');
@@ -614,6 +631,7 @@ function initNotifyModal() {
   });
 }
 
+// фильтры, ползунок цены, сортировка и вид каталога
 function initCatalogFilters() {
   const categoryTitles = {
     quad: 'Квадроциклы',
@@ -886,6 +904,7 @@ function initCatalogFilters() {
   if (urlQuery) applyFilters();
 }
 
+// логика страницы товара: табы, наличие, поиск магазина
 function initProductPage() {
   document.querySelectorAll('.product-detail__spec-tab').forEach((tab) => {
     tab.addEventListener('click', () => {

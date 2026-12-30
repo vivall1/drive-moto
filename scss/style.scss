@@ -1,3 +1,5 @@
+// главный файл стилей, собирает все компоненты
+
 @use 'variables' as *;
 @use 'base';
 @use 'components/buttons';
@@ -11,6 +13,7 @@
 @use 'components/pixel-catalog';
 @use 'components/pixel-product';
 
+// главный блок со слайдером
 .hero {
   margin-top: 81px;
 
@@ -333,6 +336,7 @@
   }
 }
 
+// синий баннер со скидками
 .promo-banner {
   margin: 86px 0 70px;
 
@@ -423,6 +427,7 @@
   margin-top: 70px;
 }
 
+// хлебные крошки
 .breadcrumbs {
   margin: 47px 0 41px;
   overflow-x: auto;

@@ -122,6 +122,24 @@ select {
     display: inline;
   }
 }
+/* Видимый фокус при навигации с клавиатуры */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #1C62CD;
+  outline-offset: 2px;
+}
+
+.mobile-menu__link--button {
+  width: 100%;
+  border: none;
+  background: none;
+  cursor: pointer;
+  text-align: left;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -3623,7 +3641,6 @@ select {
     transform: translateY(2px) rotate(-135deg);
   }
 }
-/* Pixel perfect: главная, поэлементная подгонка под макет 1920px */
 @media (min-width: 1200px) {
   body.page-home .header > .container:nth-child(1) > .header__top > .header__nav-wrap > .header__nav > .header__nav-item:nth-child(1) > .header__nav-link {
     translate: 0px 0px;
@@ -4328,6 +4345,44 @@ body.page-catalog .filter-promo-tag--selected {
     margin-left: 33px;
   }
 }
+/* Выравнивание по макету desktop-catalog 1920x2554 */
+@media (min-width: 1200px) {
+  body.page-catalog .catalog-toolbar {
+    position: relative;
+    top: -4px;
+    margin-bottom: 42px;
+  }
+  body.page-catalog .catalog-grid .product-card__title {
+    max-width: 232px;
+  }
+  body.page-catalog .pagination {
+    margin-bottom: 0;
+  }
+  body.page-catalog .footer {
+    margin-top: 99px;
+  }
+  body.page-catalog .footer__bottom {
+    margin-top: 32px;
+    margin-bottom: 6px;
+  }
+}
+/* Pixel perfect: карточка товара (product.html), изолировано под body.page-product */
+@media (min-width: 1200px) {
+  body.page-product .product-detail__badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 94px;
+    height: 44px;
+    top: 0;
+    left: 0;
+    font-size: 15px;
+  }
+}
+body.page-product .footer__social-link img[src*=vk] {
+  scale: 1.5;
+}
+
 .hero {
   margin-top: 81px;
 }
@@ -5094,56 +5149,4 @@ body.page-catalog .filter-promo-tag--selected {
     font-size: 24.6px;
     translate: 0 -3px;
   }
-}
-
-/* Видимый фокус при навигации с клавиатуры */
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-select:focus-visible,
-textarea:focus-visible {
-  outline: 2px solid #1C62CD;
-  outline-offset: 2px;
-}
-.mobile-menu__link--button {
-  width: 100%;
-  border: none;
-  background: none;
-  cursor: pointer;
-  text-align: left;
-}
-@media (min-width: 1200px) {
-body.page-catalog .catalog-toolbar {
-  position: relative;
-  top: -4px;
-  margin-bottom: 42px;
-}
-body.page-catalog .catalog-grid .product-card__title {
-  max-width: 232px;
-}
-body.page-catalog .pagination {
-  margin-bottom: 0;
-}
-body.page-catalog .footer {
-  margin-top: 99px;
-}
-body.page-catalog .footer__bottom {
-  margin-top: 32px;
-  margin-bottom: 6px;
-}
-}
-@media (min-width: 1200px) {
-body.page-product .product-detail__badge {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 94px;
-  height: 44px;
-  top: 0;
-  left: 0;
-  font-size: 15px;
-}
-}
-body.page-product .footer__social-link img[src*=vk] {
-  scale: 1.5;
 }

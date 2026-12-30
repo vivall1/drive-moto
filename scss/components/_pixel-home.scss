@@ -1,4 +1,5 @@
-/* Pixel perfect: главная, поэлементная подгонка под макет 1920px */
+// точечная подгонка главной под макет 1920
+
 @media (min-width: 1200px) {
   body.page-home .header > .container:nth-child(1) > .header__top > .header__nav-wrap > .header__nav > .header__nav-item:nth-child(1) > .header__nav-link {
     translate: 0px 0px;
