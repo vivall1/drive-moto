@@ -1,4 +1,4 @@
-# DRIVE MOTO — интернет-магазин водного транспорта и мототехники
+﻿# DRIVE MOTO — интернет-магазин водного транспорта и мототехники
 
 Курсовой проект по дисциплине «Компьютерные языки разметки» (БГТУ, факультет ИТ, кафедра информатики и веб-дизайна).
 
@@ -43,7 +43,7 @@
 
 | Главная | Каталог | Карточка товара |
 | :---: | :---: | :---: |
-| ![Desktop Главная](references/desktop-home-1920x3064.png) | ![Desktop Каталог](references/desktop-catalog-1920x2554.png) | ![Desktop Карточка товара](references/desktop-product-1920x2494.png) |
+| ![Desktop Главная](references/desktop-home-1920x3064.jpg) | ![Desktop Каталог](references/desktop-catalog-1920x2554.png) | ![Desktop Карточка товара](references/desktop-product-1920x2494.png) |
 
 ### Mobile (320 px)
 
