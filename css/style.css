@@ -46,7 +46,7 @@ body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-weight: 400;
   line-height: 1.4;
   color: #2F3035;
@@ -145,7 +145,7 @@ textarea:focus-visible {
   align-items: center;
   justify-content: center;
   padding: 16px 36px;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 14px;
   font-weight: 700;
   line-height: 1;
@@ -284,7 +284,7 @@ textarea:focus-visible {
 }
 .header__nav-link {
   display: inline-block;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 20px;
   font-weight: 700;
   line-height: 24px;
@@ -328,7 +328,7 @@ textarea:focus-visible {
   display: flex;
   align-items: flex-start;
   gap: 0;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 20px;
   font-weight: 700;
   line-height: 24px;
@@ -397,7 +397,7 @@ textarea:focus-visible {
   border-radius: 50%;
   background-color: #1C62CD;
   color: #FFFFFF;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 10px;
   font-weight: 700;
   line-height: 1;
@@ -417,7 +417,7 @@ textarea:focus-visible {
   border-radius: 50%;
   background-color: #1C62CD;
   color: #FFFFFF;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 10px;
   font-weight: 500;
   line-height: 12px;
@@ -469,7 +469,7 @@ textarea:focus-visible {
   display: flex;
   align-items: center;
   height: 100%;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 20px;
   font-weight: 400;
   color: #2F3035;
@@ -552,7 +552,7 @@ textarea:focus-visible {
   gap: 18px;
   min-height: 59px;
   padding: 0 10px 3px 10px;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 20px;
   font-weight: 400;
   line-height: 22px;
@@ -580,7 +580,7 @@ textarea:focus-visible {
 .mobile-menu__address {
   margin-top: 64px;
   padding: 0 16px 10px 44px;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 20px;
   font-weight: 700;
   line-height: 24px;
@@ -735,7 +735,7 @@ textarea:focus-visible {
     display: none;
   }
   .header__mobile-links a {
-    font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     font-size: 16px;
     font-weight: 700;
     color: #2F3035;
@@ -884,7 +884,7 @@ textarea:focus-visible {
   background: transparent;
   border: none;
   border-radius: 5px;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 20px;
   font-weight: 400;
   line-height: 24px;
@@ -935,7 +935,7 @@ textarea:focus-visible {
   background-color: #F0F0F4;
   border: none;
   outline: none;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 16px;
   color: #2F3035;
   transition: background-color 0.2s, box-shadow 0.2s;
@@ -954,7 +954,7 @@ textarea:focus-visible {
   background-color: #1C62CD;
   color: #FFFFFF;
   border: none;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -988,7 +988,7 @@ textarea:focus-visible {
   background-color: #FFFFFF;
   border: none;
   outline: none;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 14px;
   color: #2F3035;
 }
@@ -1004,7 +1004,7 @@ textarea:focus-visible {
   background-color: #1C62CD;
   color: #FFFFFF;
   border: none;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -1689,7 +1689,7 @@ textarea:focus-visible {
   height: 100%;
 }
 .category-card__title {
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 23px;
   font-weight: 700;
   line-height: 28px;
@@ -1891,7 +1891,7 @@ textarea:focus-visible {
 .footer__title {
   max-width: 230px;
   margin-bottom: 0;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 14px;
   font-weight: 700;
   line-height: 17px;
@@ -1915,7 +1915,7 @@ textarea:focus-visible {
   margin-bottom: 5px;
   background: transparent;
   border: none;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 14px;
   font-weight: 700;
   line-height: 17px;
@@ -1944,7 +1944,7 @@ textarea:focus-visible {
 }
 .footer__link {
   display: inline-block;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 14px;
   font-weight: 400;
   line-height: 17px;
@@ -1988,7 +1988,7 @@ textarea:focus-visible {
   white-space: nowrap;
 }
 .footer__policy-link, .footer__copyright {
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 10px;
   font-weight: 400;
   line-height: 12px;
@@ -4464,7 +4464,7 @@ body.page-product .footer__social-link img[src*=vk] {
 }
 .hero-slider__title {
   margin-bottom: 12px;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 38px;
   font-weight: 700;
   line-height: 1.08;
@@ -4570,7 +4570,7 @@ body.page-product .footer__social-link img[src*=vk] {
 }
 .popular-products__title {
   margin-bottom: 25px;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 25px;
   font-weight: 700;
   line-height: 30px;
@@ -4590,7 +4590,7 @@ body.page-product .footer__social-link img[src*=vk] {
 .popular-products__tab {
   position: relative;
   padding-bottom: 11px;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 15px;
   font-weight: 400;
   line-height: 18px;
@@ -4716,7 +4716,7 @@ body.page-product .footer__social-link img[src*=vk] {
 .promo-banner__title {
   width: 308px;
   flex-shrink: 0;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 36px;
   font-weight: 700;
   line-height: 36px;
@@ -4731,7 +4731,7 @@ body.page-product .footer__social-link img[src*=vk] {
   flex-shrink: 0;
   background-color: #FFFFFF;
   color: #2F3035;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 24px;
   font-weight: 500;
   text-transform: uppercase;
@@ -4792,7 +4792,7 @@ body.page-product .footer__social-link img[src*=vk] {
 
 .page-title {
   margin-bottom: 24px;
-  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Roboto", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 30px;
   font-weight: 700;
   line-height: 1.2;
